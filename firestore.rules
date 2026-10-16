@@ -1,0 +1,47 @@
+rules_version = '2';
+
+// Reglas de seguridad de Cloud Firestore para KAIZEN.
+//
+// Principio aplicado: minimo privilegio. Solo se concede acceso a las dos
+// rutas que la aplicacion consulta realmente. Todo lo que no se permite de
+// forma expresa queda denegado por defecto, de modo que una coleccion nueva
+// creada por error no queda expuesta.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ---------- DATOS DEL USUARIO ----------
+    // Cada usuario solo puede leer y escribir su propio documento y todas
+    // sus subcolecciones. La condicion request.auth.uid == userId es la que
+    // materializa la regla de negocio RN-01: el identificador de la sesion
+    // autenticada tiene que coincidir con el del documento al que se accede.
+    //
+    // La regla anidada con {document=**} extiende esa misma condicion a
+    // todas las subcolecciones, presentes y futuras, de modo que no hay que
+    // enumerarlas ni se olvida ninguna al anadir funcionalidad:
+    //
+    //   Gimnasio   gym_profile · gym_plans · gym_history
+    //              set_logs · exercise_records
+    //   Carreras   running_records · completed_sessions · pasos_log
+    //   Nutricion  food_log · food_items · food_recent · recetas
+    //              recipe_log · despensa · shopping · water_log · weight_log
+    match /users/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+
+      match /{document=**} {
+        allow read, write: if request.auth != null && request.auth.uid == userId;
+      }
+    }
+
+    // ---------- CATALOGO GLOBAL DE EJERCICIOS ----------
+    // Dato compartido por todos los usuarios y de solo lectura. La escritura
+    // se deniega de forma incondicional con "if false": ningun usuario puede
+    // alterar el catalogo desde la aplicacion. El mantenimiento se hace desde
+    // la consola de administracion, que usa el SDK de Admin y no pasa por
+    // estas reglas.
+    match /ejercicios/{document=**} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+  }
+}

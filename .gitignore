@@ -1,0 +1,80 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Firebase credentials and secrets
+*firebase-key.json
+*adminsdk*.json
+kaizen-tfg-real-21f46994f7b5.json
+# firebase_options.dart SI va al repositorio: sin el, main.dart no compila.
+# No contiene secretos, solo identificadores del proyecto. El control de
+# acceso lo ejercen las reglas de seguridad, que se aplican en el servidor.
+.env
+.env.local
+
+# Credenciales de servicio (NUNCA subir)
+serviceAccountKey.json
+*serviceAccount*.json
+
+# Memoria del TFG (se guarda aparte)
+memoria_kaizen.docx
+~$*.docx
+*.tmp
+node_modules/
+
+# ==========================================================
+#  Material de la memoria: NO va al repositorio
+# ==========================================================
+# Notas internas, borradores y versiones antiguas del documento.
+# Se conservan en el disco del autor pero no se publican.
+TFG/
+viejo_memorias/
+*.docx
+*.htm
+
+# Carpetas de compilacion anidadas (la regla /build/ solo cubre la raiz)
+android/build/
+android/app/build/
+android/.gradle/

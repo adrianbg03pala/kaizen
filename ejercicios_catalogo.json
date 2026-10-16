@@ -1,0 +1,3167 @@
+[
+  {
+    "id": "gym_pecho_001",
+    "nombre": "Press de Banca Plano",
+    "descripcion": "Levanta la barra desde el pecho en banco plano",
+    "categoriaId": "gym",
+    "musculos": [
+      "pecho"
+    ],
+    "musculosSecundarios": [
+      "triceps",
+      "hombros"
+    ],
+    "equipamiento": [
+      "barra",
+      "banco"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Acuéstate en el banco plano\n2. Agarra la barra a la altura de los hombros\n3. Baja la barra hacia el pecho\n4. Empuja hacia arriba hasta extensión completa\n5. Controla el movimiento",
+    "repBase": 8,
+    "seriesBase": 4,
+    "patron": "empuje_horizontal",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_pecho_002",
+    "nombre": "Press de Banca Inclinado",
+    "descripcion": "Press de banca con banco inclinado 45°",
+    "categoriaId": "gym",
+    "musculos": [
+      "pecho"
+    ],
+    "musculosSecundarios": [
+      "hombros",
+      "triceps"
+    ],
+    "equipamiento": [
+      "barra",
+      "banco_inclinado"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Ajusta el banco a 45 grados\n2. Acuéstate con pies firmes\n3. Baja la barra hacia el pecho superior\n4. Empuja hacia arriba\n5. Mantén control",
+    "repBase": 8,
+    "seriesBase": 3,
+    "patron": "empuje_horizontal",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_pecho_003",
+    "nombre": "Press de Banca Declinado",
+    "descripcion": "Press de banca con banco declinado",
+    "categoriaId": "gym",
+    "musculos": [
+      "pecho"
+    ],
+    "musculosSecundarios": [
+      "triceps"
+    ],
+    "equipamiento": [
+      "barra",
+      "banco_declinado"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Acuéstate en banco declinado\n2. Fija los pies\n3. Baja la barra hacia el pecho\n4. Empuja hacia arriba\n5. Evita lastimarte el cuello",
+    "repBase": 10,
+    "seriesBase": 3,
+    "patron": "empuje_horizontal",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_pecho_004",
+    "nombre": "Press de Pecho con Mancuernas",
+    "descripcion": "Press horizontal con mancuernas en banco",
+    "categoriaId": "gym",
+    "musculos": [
+      "pecho"
+    ],
+    "musculosSecundarios": [
+      "triceps",
+      "hombros"
+    ],
+    "equipamiento": [
+      "mancuernas",
+      "banco"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Acuéstate con mancuernas a la altura del pecho\n2. Levanta hasta extensión completa\n3. Baja controlado\n4. Siente el estiramiento del pecho",
+    "repBase": 10,
+    "seriesBase": 3,
+    "patron": "empuje_horizontal",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_pecho_005",
+    "nombre": "Press Inclinado con Mancuernas",
+    "descripcion": "Press con mancuernas en banco inclinado",
+    "categoriaId": "gym",
+    "musculos": [
+      "pecho"
+    ],
+    "musculosSecundarios": [
+      "hombros"
+    ],
+    "equipamiento": [
+      "mancuernas",
+      "banco_inclinado"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Banco inclinado 45°\n2. Mancuernas a la altura del pecho\n3. Levanta hacia arriba\n4. Baja con control\n5. Movimiento lento",
+    "repBase": 10,
+    "seriesBase": 3,
+    "patron": "empuje_horizontal",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_pecho_006",
+    "nombre": "Aperturas con Mancuernas",
+    "descripcion": "Movimiento de pecho con arco controlado",
+    "categoriaId": "gym",
+    "musculos": [
+      "pecho"
+    ],
+    "musculosSecundarios": [
+      "hombros"
+    ],
+    "equipamiento": [
+      "mancuernas",
+      "banco"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Acuéstate con brazos extendidos arriba\n2. Baja las mancuernas describiendo un arco\n3. Siente el estiramiento del pecho\n4. Vuelve a la posición inicial\n5. Ligera flexión en los codos",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "aislamiento_pecho",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 3
+  },
+  {
+    "id": "gym_pecho_007",
+    "nombre": "Aperturas Inclinadas",
+    "descripcion": "Aperturas con mancuernas en banco inclinado",
+    "categoriaId": "gym",
+    "musculos": [
+      "pecho"
+    ],
+    "musculosSecundarios": [
+      "hombros"
+    ],
+    "equipamiento": [
+      "mancuernas",
+      "banco_inclinado"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Banco a 45°, brazos extendidos\n2. Baja las mancuernas en arco\n3. Pecho superior se estira más\n4. Vuelve arriba\n5. Movimiento fluido",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "aislamiento_pecho",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 3
+  },
+  {
+    "id": "gym_pecho_008",
+    "nombre": "Flexiones",
+    "descripcion": "Ejercicio clásico usando peso corporal",
+    "categoriaId": "gym",
+    "musculos": [
+      "pecho"
+    ],
+    "musculosSecundarios": [
+      "triceps",
+      "hombros",
+      "core"
+    ],
+    "equipamiento": [],
+    "dificultad": "principiante",
+    "instrucciones": "1. Posición de plancha\n2. Manos bajo los hombros\n3. Baja el cuerpo hasta casi tocar el piso\n4. Empuja hacia arriba\n5. Mantén el core contraído",
+    "repBase": 15,
+    "seriesBase": 3,
+    "patron": "empuje_horizontal",
+    "tipo": "compuesto",
+    "entorno": "casa",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_pecho_009",
+    "nombre": "Flexiones Inclinadas",
+    "descripcion": "Flexiones con manos elevadas",
+    "categoriaId": "gym",
+    "musculos": [
+      "pecho"
+    ],
+    "musculosSecundarios": [
+      "triceps"
+    ],
+    "equipamiento": [
+      "banco"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Manos en un banco elevado\n2. Posición de plancha\n3. Baja el cuerpo\n4. Sube empujando\n5. Más fácil que flexiones normales",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "empuje_horizontal",
+    "tipo": "compuesto",
+    "entorno": "ambos",
+    "prioridad": 3
+  },
+  {
+    "id": "gym_pecho_010",
+    "nombre": "Máquina Pectoral",
+    "descripcion": "Máquina de pecho tipo butterfly",
+    "categoriaId": "gym",
+    "musculos": [
+      "pecho"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "maquina_pecho"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Siéntate en la máquina\n2. Pecho sobre el reposacabezas\n3. Agarra los mangos\n4. Tira hacia ti\n5. Vuelve controlado",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "aislamiento_pecho",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_pecho_011",
+    "nombre": "Máquina Press de Pecho",
+    "descripcion": "Máquina de press horizontal",
+    "categoriaId": "gym",
+    "musculos": [
+      "pecho"
+    ],
+    "musculosSecundarios": [
+      "triceps"
+    ],
+    "equipamiento": [
+      "maquina_press"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Siéntate con espalda recta\n2. Manos a la altura del pecho\n3. Empuja hacia adelante\n4. Vuelve controlado\n5. Movimiento suave",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "empuje_horizontal",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_pecho_012",
+    "nombre": "Fondos en Paralelas",
+    "descripcion": "Fondos entre dos barras paralelas",
+    "categoriaId": "gym",
+    "musculos": [
+      "pecho",
+      "triceps"
+    ],
+    "musculosSecundarios": [
+      "hombros"
+    ],
+    "equipamiento": [
+      "paralelas"
+    ],
+    "dificultad": "avanzado",
+    "instrucciones": "1. Cuelga entre las paralelas\n2. Brazos extendidos\n3. Baja flexionando codos\n4. Inclínate hacia adelante para pecho\n5. Sube hasta extensión completa",
+    "repBase": 6,
+    "seriesBase": 3,
+    "patron": "empuje_vertical",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_pecho_013",
+    "nombre": "Cruces en Polea",
+    "descripcion": "Cruce de brazos en poleas",
+    "categoriaId": "gym",
+    "musculos": [
+      "pecho"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "poleas"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. De pie entre dos poleas altas\n2. Brazos extendidos\n3. Tira los mangos hacia abajo y cruzados\n4. Siente la contracción del pecho\n5. Vuelve controlado",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "aislamiento_pecho",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 3
+  },
+  {
+    "id": "gym_pecho_014",
+    "nombre": "Press con Barra Hex",
+    "descripcion": "Press con barra hexagonal",
+    "categoriaId": "gym",
+    "musculos": [
+      "pecho",
+      "triceps"
+    ],
+    "musculosSecundarios": [
+      "hombros"
+    ],
+    "equipamiento": [
+      "barra_hex",
+      "banco"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Acuéstate en el banco\n2. Agarra la barra hex\n3. Levanta hacia arriba\n4. Baja lentamente\n5. Agarre diferente que barra normal",
+    "repBase": 8,
+    "seriesBase": 3,
+    "patron": "empuje_horizontal",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 3
+  },
+  {
+    "id": "gym_pecho_015",
+    "nombre": "Aperturas en Máquina",
+    "descripcion": "Máquina de aperturas de pecho",
+    "categoriaId": "gym",
+    "musculos": [
+      "pecho"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "maquina_aperturas"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Siéntate en la máquina\n2. Coloca los brazos en los mangos\n3. Tira hacia ti describiendo arco\n4. Vuelve a la posición inicial\n5. Movimiento controlado",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "aislamiento_pecho",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 3
+  },
+  {
+    "id": "gym_espalda_001",
+    "nombre": "Jalón Lateral",
+    "descripcion": "Tira la barra desde arriba hacia el pecho",
+    "categoriaId": "gym",
+    "musculos": [
+      "espalda_dorsal"
+    ],
+    "musculosSecundarios": [
+      "biceps",
+      "hombros"
+    ],
+    "equipamiento": [
+      "maquina_jalon"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Siéntate en la máquina\n2. Agarra la barra con brazos extendidos\n3. Tira hacia el pecho\n4. Controla la subida\n5. Codos hacia atrás",
+    "repBase": 10,
+    "seriesBase": 3,
+    "patron": "tiron_vertical",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_espalda_002",
+    "nombre": "Jalón Frontal Estrecho",
+    "descripcion": "Jalón con agarre cerrado",
+    "categoriaId": "gym",
+    "musculos": [
+      "espalda_dorsal",
+      "biceps"
+    ],
+    "musculosSecundarios": [
+      "hombros"
+    ],
+    "equipamiento": [
+      "maquina_jalon"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Agarre cerrado en la barra\n2. Tira hacia el pecho\n3. Más énfasis en espalda media\n4. Baja controlado\n5. Movimiento profundo",
+    "repBase": 10,
+    "seriesBase": 3,
+    "patron": "tiron_vertical",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_espalda_003",
+    "nombre": "Jalón Inverso",
+    "descripcion": "Jalón con agarre invertido (palmas hacia ti)",
+    "categoriaId": "gym",
+    "musculos": [
+      "espalda_dorsal",
+      "biceps"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "maquina_jalon"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Agarre inverso en la barra\n2. Tira hacia el pecho\n3. Más trabajo de bíceps\n4. Baja lentamente\n5. Codos cerca del cuerpo",
+    "repBase": 10,
+    "seriesBase": 3,
+    "patron": "tiron_vertical",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_espalda_004",
+    "nombre": "Remo en Máquina Horizontal",
+    "descripcion": "Movimiento de tracción horizontal",
+    "categoriaId": "gym",
+    "musculos": [
+      "espalda_dorsal"
+    ],
+    "musculosSecundarios": [
+      "biceps",
+      "hombros"
+    ],
+    "equipamiento": [
+      "maquina_remo"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Siéntate en la máquina\n2. Agarra los mangos\n3. Tira hacia ti en línea recta\n4. Extiende los brazos controlado\n5. Movimiento suave",
+    "repBase": 10,
+    "seriesBase": 3,
+    "patron": "tiron_horizontal",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_espalda_005",
+    "nombre": "Remo Cerrado",
+    "descripcion": "Remo con agarre cerrado",
+    "categoriaId": "gym",
+    "musculos": [
+      "espalda_dorsal"
+    ],
+    "musculosSecundarios": [
+      "biceps"
+    ],
+    "equipamiento": [
+      "maquina_remo"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Agarre cerrado en los mangos\n2. Tira hacia ti\n3. Codos hacia atrás\n4. Vuelve con control\n5. Contrae la espalda",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "tiron_horizontal",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_espalda_006",
+    "nombre": "Dominadas",
+    "descripcion": "Levanta tu cuerpo colgando de una barra",
+    "categoriaId": "gym",
+    "musculos": [
+      "espalda_dorsal"
+    ],
+    "musculosSecundarios": [
+      "biceps",
+      "core"
+    ],
+    "equipamiento": [
+      "barra_dominadas"
+    ],
+    "dificultad": "avanzado",
+    "instrucciones": "1. Cuelga de la barra\n2. Agarre más ancho que los hombros\n3. Tira hacia arriba hasta pasar la barbilla\n4. Baja controlado\n5. Mantén el core tenso",
+    "repBase": 6,
+    "seriesBase": 3,
+    "patron": "tiron_vertical",
+    "tipo": "compuesto",
+    "entorno": "ambos",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_espalda_007",
+    "nombre": "Dominadas Cerradas",
+    "descripcion": "Dominadas con agarre cerrado",
+    "categoriaId": "gym",
+    "musculos": [
+      "espalda_dorsal",
+      "biceps"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "barra_dominadas"
+    ],
+    "dificultad": "avanzado",
+    "instrucciones": "1. Agarre cerrado en la barra\n2. Cuelga con brazos extendidos\n3. Tira hacia arriba\n4. Más trabajo de bíceps\n5. Baja completo",
+    "repBase": 6,
+    "seriesBase": 3,
+    "patron": "tiron_vertical",
+    "tipo": "compuesto",
+    "entorno": "ambos",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_espalda_008",
+    "nombre": "Remo con Barra",
+    "descripcion": "Levanta la barra desde el piso hacia la cintura",
+    "categoriaId": "gym",
+    "musculos": [
+      "espalda_dorsal",
+      "espalda_baja"
+    ],
+    "musculosSecundarios": [
+      "biceps",
+      "glúteos"
+    ],
+    "equipamiento": [
+      "barra"
+    ],
+    "dificultad": "avanzado",
+    "instrucciones": "1. Párate con pies a la altura de los hombros\n2. La barra en el piso\n3. Espalda recta al levantar\n4. Levanta hacia la cintura\n5. Baja controlado",
+    "repBase": 6,
+    "seriesBase": 4,
+    "patron": "tiron_horizontal",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_espalda_009",
+    "nombre": "Remo Pendlay",
+    "descripcion": "Remo con barra en posición de pendiente",
+    "categoriaId": "gym",
+    "musculos": [
+      "espalda_dorsal"
+    ],
+    "musculosSecundarios": [
+      "biceps"
+    ],
+    "equipamiento": [
+      "barra",
+      "banco"
+    ],
+    "dificultad": "avanzado",
+    "instrucciones": "1. Inclínate 45° con pecho sobre banco\n2. Barra en el piso\n3. Levanta hacia el pecho\n4. Contrae la espalda\n5. Baja controlado",
+    "repBase": 8,
+    "seriesBase": 4,
+    "patron": "tiron_horizontal",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_espalda_010",
+    "nombre": "Remo Inclinado",
+    "descripcion": "Remo con mancuernas en posición inclinada",
+    "categoriaId": "gym",
+    "musculos": [
+      "espalda_dorsal"
+    ],
+    "musculosSecundarios": [
+      "biceps"
+    ],
+    "equipamiento": [
+      "mancuernas"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Inclínate 45° con mancuernas\n2. Brazos extendidos\n3. Tira hacia las costillas\n4. Codos hacia atrás\n5. Baja con control",
+    "repBase": 10,
+    "seriesBase": 3,
+    "patron": "tiron_horizontal",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_espalda_011",
+    "nombre": "Remo con Mancuerna",
+    "descripcion": "Remo unilateral con mancuerna",
+    "categoriaId": "gym",
+    "musculos": [
+      "espalda_dorsal"
+    ],
+    "musculosSecundarios": [
+      "biceps",
+      "core"
+    ],
+    "equipamiento": [
+      "mancuerna",
+      "banco"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Apoya una rodilla en el banco\n2. Mancuerna en una mano\n3. Tira hacia la cadera\n4. Siente la contracción\n5. Baja lentamente",
+    "repBase": 10,
+    "seriesBase": 3,
+    "patron": "tiron_horizontal",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_espalda_012",
+    "nombre": "Tirón al Pecho Alto",
+    "descripcion": "Movimiento de tracción vertical alta",
+    "categoriaId": "gym",
+    "musculos": [
+      "espalda_dorsal",
+      "hombros"
+    ],
+    "musculosSecundarios": [
+      "biceps"
+    ],
+    "equipamiento": [
+      "poleas"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. De pie frente a una polea\n2. Cuerda o barra en mano\n3. Tira hacia arriba a la altura del pecho\n4. Codos hacia atrás\n5. Baja con control",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "tiron_horizontal",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 3
+  },
+  {
+    "id": "gym_espalda_013",
+    "nombre": "Face Pulls",
+    "descripcion": "Tira de una cuerda hacia la cara",
+    "categoriaId": "gym",
+    "musculos": [
+      "espalda_dorsal",
+      "hombros"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "polea",
+      "cuerda"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. De pie con cuerda en polea alta\n2. Tira hacia la cara\n3. Codos hacia los lados\n4. Excelente para hombros\n5. Baja controlado",
+    "repBase": 15,
+    "seriesBase": 3,
+    "patron": "hombro_posterior",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_espalda_014",
+    "nombre": "Máquina de Espalda",
+    "descripcion": "Máquina de tracción de espalda",
+    "categoriaId": "gym",
+    "musculos": [
+      "espalda_dorsal"
+    ],
+    "musculosSecundarios": [
+      "biceps"
+    ],
+    "equipamiento": [
+      "maquina_espalda"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Siéntate en la máquina\n2. Agarra los mangos\n3. Tira hacia el cuerpo\n4. Contrae la espalda\n5. Vuelve lentamente",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "tiron_horizontal",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_espalda_015",
+    "nombre": "Shrugs con Barra",
+    "descripcion": "Encogimiento de hombros con barra",
+    "categoriaId": "gym",
+    "musculos": [
+      "trapecio"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "barra"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. De pie con barra en manos\n2. Brazos extendidos\n3. Sube los hombros hacia las orejas\n4. Mantén un segundo\n5. Baja controlado",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "trapecio",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 3
+  },
+  {
+    "id": "gym_espalda_016",
+    "nombre": "Shrugs con Mancuernas",
+    "descripcion": "Encogimiento de hombros con mancuernas",
+    "categoriaId": "gym",
+    "musculos": [
+      "trapecio"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "mancuernas"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. De pie con mancuernas a los lados\n2. Sube los hombros\n3. Contrae el trapecio\n4. Baja lentamente\n5. Movimiento simple pero efectivo",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "trapecio",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 3
+  },
+  {
+    "id": "gym_espalda_017",
+    "nombre": "Remo T",
+    "descripcion": "Remo con barra en forma de T",
+    "categoriaId": "gym",
+    "musculos": [
+      "espalda_dorsal"
+    ],
+    "musculosSecundarios": [
+      "biceps"
+    ],
+    "equipamiento": [
+      "barra_t"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Coloca barra en máquina T\n2. De pie sobre la plataforma\n3. Tira hacia el pecho\n4. Codos hacia atrás\n5. Excelente para espalda media",
+    "repBase": 8,
+    "seriesBase": 3,
+    "patron": "tiron_horizontal",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_espalda_018",
+    "nombre": "Peso Muerto Rumano",
+    "descripcion": "Variación del peso muerto con énfasis en espalda baja",
+    "categoriaId": "gym",
+    "musculos": [
+      "isquiotibiales"
+    ],
+    "musculosSecundarios": [
+      "glúteos",
+      "espalda_baja"
+    ],
+    "equipamiento": [
+      "barra"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. De pie con barra en mano\n2. Inclínate desde las caderas\n3. Piernas casi rectas\n4. Siente el estiramiento de isquiotibiales\n5. Vuelve a la vertical",
+    "repBase": 8,
+    "seriesBase": 3,
+    "patron": "cadera",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_hombros_001",
+    "nombre": "Press Militar",
+    "descripcion": "Levanta la barra desde los hombros hacia arriba",
+    "categoriaId": "gym",
+    "musculos": [
+      "hombros"
+    ],
+    "musculosSecundarios": [
+      "triceps",
+      "pecho"
+    ],
+    "equipamiento": [
+      "barra",
+      "banco"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Siéntate en el banco\n2. Barra a la altura de los hombros\n3. Empuja hacia arriba\n4. Brazos casi rectos\n5. Baja controlado",
+    "repBase": 8,
+    "seriesBase": 3,
+    "patron": "empuje_vertical",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_hombros_002",
+    "nombre": "Press de Hombros con Mancuernas",
+    "descripcion": "Press militar con mancuernas",
+    "categoriaId": "gym",
+    "musculos": [
+      "hombros"
+    ],
+    "musculosSecundarios": [
+      "triceps"
+    ],
+    "equipamiento": [
+      "mancuernas",
+      "banco"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Siéntate con mancuernas a la altura de los hombros\n2. Levanta hacia arriba\n3. Mayor rango de movimiento que barra\n4. Baja lentamente\n5. Movimiento fluido",
+    "repBase": 10,
+    "seriesBase": 3,
+    "patron": "empuje_vertical",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_hombros_003",
+    "nombre": "Elevaciones Laterales",
+    "descripcion": "Levanta mancuernas hacia los lados",
+    "categoriaId": "gym",
+    "musculos": [
+      "hombros"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "mancuernas"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. De pie con mancuernas\n2. Levanta hacia los lados\n3. Hasta la altura de los hombros\n4. Baja controlado\n5. Ligera flexión en los codos",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "hombro_lateral",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_hombros_004",
+    "nombre": "Elevaciones Frontales",
+    "descripcion": "Levanta mancuernas hacia el frente",
+    "categoriaId": "gym",
+    "musculos": [
+      "hombros"
+    ],
+    "musculosSecundarios": [
+      "pecho"
+    ],
+    "equipamiento": [
+      "mancuernas"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. De pie con mancuernas\n2. Levanta hacia el frente\n3. Hasta la altura de los hombros\n4. Baja controlado\n5. Brazos casi rectos",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "hombro_anterior",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 3
+  },
+  {
+    "id": "gym_hombros_005",
+    "nombre": "Elevaciones Traseras",
+    "descripcion": "Levanta mancuernas hacia atrás (pájaro)",
+    "categoriaId": "gym",
+    "musculos": [
+      "hombros",
+      "espalda_dorsal"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "mancuernas",
+      "banco"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Inclínate 90°\n2. Mancuernas bajo el cuerpo\n3. Levanta hacia los lados\n4. Siente el hombro trasero\n5. Baja lentamente",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "hombro_posterior",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_hombros_006",
+    "nombre": "Press en Máquina",
+    "descripcion": "Máquina de press de hombros",
+    "categoriaId": "gym",
+    "musculos": [
+      "hombros"
+    ],
+    "musculosSecundarios": [
+      "triceps"
+    ],
+    "equipamiento": [
+      "maquina_hombros"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Siéntate en la máquina\n2. Mangos a la altura de los hombros\n3. Empuja hacia adelante/arriba\n4. Vuelve lentamente\n5. Movimiento suave",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "empuje_vertical",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_hombros_007",
+    "nombre": "Rotación Externa de Hombro",
+    "descripcion": "Rotación externa del hombro con mancuerna",
+    "categoriaId": "gym",
+    "musculos": [
+      "hombros"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "mancuerna"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. De lado acostado\n2. Codo flexionado 90°\n3. Rota hacia adelante\n4. Siente la rotación del hombro\n5. Baja controlado",
+    "repBase": 15,
+    "seriesBase": 2,
+    "patron": "rotador",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 3
+  },
+  {
+    "id": "gym_hombros_008",
+    "nombre": "Rotación Interna de Hombro",
+    "descripcion": "Rotación interna del hombro con mancuerna",
+    "categoriaId": "gym",
+    "musculos": [
+      "hombros"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "mancuerna"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. De lado acostado\n2. Codo flexionado 90°\n3. Rota hacia adentro\n4. Movimiento controlado\n5. Importante para salud de hombro",
+    "repBase": 15,
+    "seriesBase": 2,
+    "patron": "rotador",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 3
+  },
+  {
+    "id": "gym_hombros_009",
+    "nombre": "Lateral Raise en Máquina",
+    "descripcion": "Máquina de elevaciones laterales",
+    "categoriaId": "gym",
+    "musculos": [
+      "hombros"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "maquina_lateral"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Siéntate en la máquina\n2. Brazos en los mangos\n3. Levanta hacia los lados\n4. Baja controlado\n5. Máquina estabiliza el movimiento",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "hombro_lateral",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_hombros_010",
+    "nombre": "Upright Row",
+    "descripcion": "Remo vertical con barra",
+    "categoriaId": "gym",
+    "musculos": [
+      "hombros",
+      "trapecio"
+    ],
+    "musculosSecundarios": [
+      "biceps"
+    ],
+    "equipamiento": [
+      "barra"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. De pie con barra\n2. Brazos extendidos\n3. Tira hacia arriba cerca del cuerpo\n4. Codos arriba de las manos\n5. Baja lentamente",
+    "repBase": 10,
+    "seriesBase": 3,
+    "patron": "tiron_vertical",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 3
+  },
+  {
+    "id": "gym_hombros_011",
+    "nombre": "Upright Row con Mancuernas",
+    "descripcion": "Remo vertical con mancuernas",
+    "categoriaId": "gym",
+    "musculos": [
+      "hombros",
+      "trapecio"
+    ],
+    "musculosSecundarios": [
+      "biceps"
+    ],
+    "equipamiento": [
+      "mancuernas"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. De pie con mancuernas\n2. Tira hacia arriba\n3. Codos hacia los lados\n4. Mayor libertad de movimiento\n5. Baja con control",
+    "repBase": 10,
+    "seriesBase": 3,
+    "patron": "tiron_vertical",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 3
+  },
+  {
+    "id": "gym_hombros_012",
+    "nombre": "Reverse Pec Deck",
+    "descripcion": "Máquina para hombros traseros",
+    "categoriaId": "gym",
+    "musculos": [
+      "hombros",
+      "espalda_dorsal"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "maquina_reverse_pec"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Siéntate en la máquina\n2. Pecho sobre el reposacabezas\n3. Tira los mangos hacia ti\n4. Siente el hombro trasero\n5. Vuelve lentamente",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "hombro_posterior",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_biceps_001",
+    "nombre": "Curl de Bíceps con Barra",
+    "descripcion": "Flexiona los codos levantando la barra",
+    "categoriaId": "gym",
+    "musculos": [
+      "biceps"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "barra"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. De pie con la barra\n2. Brazos extendidos\n3. Flexiona los codos\n4. Levanta la barra hasta el pecho\n5. Baja controlado",
+    "repBase": 10,
+    "seriesBase": 3,
+    "patron": "biceps",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_biceps_002",
+    "nombre": "Curl de Bíceps con Mancuernas",
+    "descripcion": "Flexiona los codos con mancuernas",
+    "categoriaId": "gym",
+    "musculos": [
+      "biceps"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "mancuernas"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. De pie con mancuernas a los lados\n2. Flexiona los codos\n3. Levanta hacia el pecho\n4. Mayor rango de movimiento\n5. Baja controlado",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "biceps",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_biceps_003",
+    "nombre": "Curl en Banco Inclinado",
+    "descripcion": "Curl en banco inclinado 45°",
+    "categoriaId": "gym",
+    "musculos": [
+      "biceps"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "mancuernas",
+      "banco_inclinado"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Acuéstate en banco inclinado\n2. Mancuernas a los lados\n3. Levanta hacia los hombros\n4. Mayor estiramiento inicial\n5. Baja lentamente",
+    "repBase": 10,
+    "seriesBase": 3,
+    "patron": "biceps",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_biceps_004",
+    "nombre": "Curl Predicador",
+    "descripcion": "Curl con brazos apoyados en un banco inclinado",
+    "categoriaId": "gym",
+    "musculos": [
+      "biceps"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "barra",
+      "banco_predicador"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Brazos apoyados en el banco\n2. Barra en las manos\n3. Flexiona los codos\n4. No puedes hacer trampa\n5. Baja completamente",
+    "repBase": 10,
+    "seriesBase": 3,
+    "patron": "biceps",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_biceps_005",
+    "nombre": "Curl Concentrado",
+    "descripcion": "Curl unilateral de bíceps",
+    "categoriaId": "gym",
+    "musculos": [
+      "biceps"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "mancuerna",
+      "banco"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Siéntate en el banco\n2. Brazo apoyado en la pierna\n3. Mancuerna en la mano\n4. Flexiona hacia el pecho\n5. Máxima contracción",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "biceps",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 3
+  },
+  {
+    "id": "gym_biceps_006",
+    "nombre": "Curl en Máquina",
+    "descripcion": "Máquina de curl de bíceps",
+    "categoriaId": "gym",
+    "musculos": [
+      "biceps"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "maquina_curl"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Siéntate en la máquina\n2. Brazos en los mangos\n3. Flexiona los codos\n4. Vuelve lentamente\n5. Movimiento controlado",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "biceps",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_biceps_007",
+    "nombre": "Curl en Polea",
+    "descripcion": "Curl de bíceps en polea",
+    "categoriaId": "gym",
+    "musculos": [
+      "biceps"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "polea",
+      "barra"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. De pie frente a la polea\n2. Agarra la barra\n3. Flexiona los codos\n4. Tensión constante\n5. Baja con control",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "biceps",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_biceps_008",
+    "nombre": "Curl Martillo",
+    "descripcion": "Curl de bíceps con agarre neutro",
+    "categoriaId": "gym",
+    "musculos": [
+      "biceps",
+      "antebrazo"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "mancuernas"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. De pie con mancuernas\n2. Agarre como martillo (palmas se ven)\n3. Flexiona los codos\n4. Levanta hasta el pecho\n5. También trabaja antebrazo",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "biceps",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_triceps_001",
+    "nombre": "Extensión de Tríceps en Polea",
+    "descripcion": "Extiende los brazos hacia abajo en polea",
+    "categoriaId": "gym",
+    "musculos": [
+      "triceps"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "polea",
+      "barra"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. De frente a la polea\n2. Brazos flexionados\n3. Extiende hacia abajo\n4. Contrae el tríceps\n5. Vuelve controlado",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "triceps",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_triceps_002",
+    "nombre": "Extensión de Tríceps en Polea con Cuerda",
+    "descripcion": "Extensión con cuerda en polea",
+    "categoriaId": "gym",
+    "musculos": [
+      "triceps"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "polea",
+      "cuerda"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Agarra la cuerda\n2. Brazos flexionados\n3. Extiende hacia abajo\n4. Separa la cuerda al final\n5. Mayor rango de movimiento",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "triceps",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_triceps_003",
+    "nombre": "Fondos en Banco",
+    "descripcion": "Levanta el cuerpo usando brazos y un banco",
+    "categoriaId": "gym",
+    "musculos": [
+      "triceps"
+    ],
+    "musculosSecundarios": [
+      "pecho",
+      "hombros"
+    ],
+    "equipamiento": [
+      "banco"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Manos en el banco atrás\n2. Pies en el piso\n3. Baja flexionando codos\n4. Sube hasta extensión\n5. Mantén el cuerpo cerca del banco",
+    "repBase": 8,
+    "seriesBase": 3,
+    "patron": "empuje_vertical",
+    "tipo": "compuesto",
+    "entorno": "ambos",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_triceps_004",
+    "nombre": "Fondos en Paralelas",
+    "descripcion": "Fondos entre dos barras paralelas",
+    "categoriaId": "gym",
+    "musculos": [
+      "triceps"
+    ],
+    "musculosSecundarios": [
+      "pecho",
+      "hombros"
+    ],
+    "equipamiento": [
+      "paralelas"
+    ],
+    "dificultad": "avanzado",
+    "instrucciones": "1. Cuelga entre las paralelas\n2. Brazos extendidos\n3. Baja flexionando codos\n4. Cuerpo vertical para tríceps\n5. Sube hasta extensión",
+    "repBase": 6,
+    "seriesBase": 3,
+    "patron": "empuje_vertical",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_triceps_005",
+    "nombre": "Extensión de Tríceps con Mancuerna",
+    "descripcion": "Extiende el brazo hacia arriba con mancuerna",
+    "categoriaId": "gym",
+    "musculos": [
+      "triceps"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "mancuerna"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. De pie con mancuerna arriba\n2. Flexiona el codo\n3. Extiende hacia arriba\n4. Siente el tríceps\n5. Baja controlado",
+    "repBase": 10,
+    "seriesBase": 3,
+    "patron": "triceps",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_triceps_006",
+    "nombre": "Extensión de Tríceps Acostado",
+    "descripcion": "Extensión acostado en banco (Skull Crushers)",
+    "categoriaId": "gym",
+    "musculos": [
+      "triceps"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "barra",
+      "banco"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Acuéstate en el banco\n2. Barra sobre el pecho\n3. Flexiona los codos\n4. Baja hacia la frente\n5. Extiende hacia arriba",
+    "repBase": 10,
+    "seriesBase": 3,
+    "patron": "triceps",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_triceps_007",
+    "nombre": "Press de Banca Cerrado",
+    "descripcion": "Press de banca con agarre cerrado",
+    "categoriaId": "gym",
+    "musculos": [
+      "triceps",
+      "pecho"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "barra",
+      "banco"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Agarre cercano en la barra\n2. Acuéstate en el banco\n3. Baja hacia el pecho\n4. Empuja hacia arriba\n5. Más énfasis en tríceps",
+    "repBase": 8,
+    "seriesBase": 3,
+    "patron": "empuje_horizontal",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_triceps_008",
+    "nombre": "Máquina de Tríceps",
+    "descripcion": "Máquina de extensión de tríceps",
+    "categoriaId": "gym",
+    "musculos": [
+      "triceps"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "maquina_triceps"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Siéntate en la máquina\n2. Agarra los mangos\n3. Extiende los brazos\n4. Vuelve lentamente\n5. Máquina estabiliza",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "triceps",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_triceps_009",
+    "nombre": "Dips en Máquina",
+    "descripcion": "Dips asistidos en máquina",
+    "categoriaId": "gym",
+    "musculos": [
+      "triceps"
+    ],
+    "musculosSecundarios": [
+      "pecho",
+      "hombros"
+    ],
+    "equipamiento": [
+      "maquina_dips"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Siéntate en la máquina\n2. Brazos en los mangos\n3. Presiona hacia abajo\n4. Máquina compensa peso\n5. Ideal para empezar",
+    "repBase": 10,
+    "seriesBase": 3,
+    "patron": "empuje_vertical",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_triceps_010",
+    "nombre": "Overhead Press Cerrado",
+    "descripcion": "Press militar con agarre cerrado",
+    "categoriaId": "gym",
+    "musculos": [
+      "triceps",
+      "hombros"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "barra",
+      "banco"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Agarre cerrado en la barra\n2. Siéntate con espalda recta\n3. Levanta hacia arriba\n4. Más trabajo de tríceps\n5. Baja controlado",
+    "repBase": 8,
+    "seriesBase": 3,
+    "patron": "empuje_vertical",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 3
+  },
+  {
+    "id": "gym_piernas_001",
+    "nombre": "Sentadilla",
+    "descripcion": "Baja flexionando las rodillas",
+    "categoriaId": "gym",
+    "musculos": [
+      "cuadriceps"
+    ],
+    "musculosSecundarios": [
+      "glúteos",
+      "isquiotibiales"
+    ],
+    "equipamiento": [],
+    "dificultad": "principiante",
+    "instrucciones": "1. De pie, pies a la altura de los hombros\n2. Baja como si te sentaras\n3. Rodillas alineadas con los dedos\n4. Profundidad hasta 90° mínimo\n5. Sube hasta posición inicial",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "rodilla",
+    "tipo": "compuesto",
+    "entorno": "casa",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_piernas_002",
+    "nombre": "Sentadilla con Barra",
+    "descripcion": "Sentadilla con carga de barra en los hombros",
+    "categoriaId": "gym",
+    "musculos": [
+      "cuadriceps"
+    ],
+    "musculosSecundarios": [
+      "glúteos",
+      "isquiotibiales"
+    ],
+    "equipamiento": [
+      "barra"
+    ],
+    "dificultad": "avanzado",
+    "instrucciones": "1. Barra en los hombros\n2. Pies a la altura de los hombros\n3. Baja hasta 90 grados\n4. Rodillas en línea con dedos\n5. Sube con control",
+    "repBase": 8,
+    "seriesBase": 4,
+    "patron": "rodilla",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_piernas_003",
+    "nombre": "Sentadilla Frontal",
+    "descripcion": "Sentadilla con barra al frente",
+    "categoriaId": "gym",
+    "musculos": [
+      "cuadriceps"
+    ],
+    "musculosSecundarios": [
+      "core"
+    ],
+    "equipamiento": [
+      "barra"
+    ],
+    "dificultad": "avanzado",
+    "instrucciones": "1. Barra al frente a la altura del cuello\n2. Pecho arriba\n3. Baja profundo\n4. Más énfasis en cuádriceps\n5. Sube controlado",
+    "repBase": 8,
+    "seriesBase": 3,
+    "patron": "rodilla",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_piernas_004",
+    "nombre": "Prensa de Piernas",
+    "descripcion": "Máquina de prensa horizontal para piernas",
+    "categoriaId": "gym",
+    "musculos": [
+      "cuadriceps"
+    ],
+    "musculosSecundarios": [
+      "glúteos"
+    ],
+    "equipamiento": [
+      "maquina_prensa"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Siéntate en la máquina\n2. Pies en la plataforma\n3. Extiende las piernas\n4. No bloquees las rodillas\n5. Baja controlado",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "rodilla",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_piernas_005",
+    "nombre": "Extensión de Cuádriceps",
+    "descripcion": "Extiende las piernas en la máquina",
+    "categoriaId": "gym",
+    "musculos": [
+      "cuadriceps"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "maquina_extension"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Siéntate en la máquina\n2. Coloca los tobillos bajo la almohadilla\n3. Extiende las piernas completamente\n4. Baja controlado\n5. Máximo 2 segundos en la cima",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "cuadriceps",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_piernas_006",
+    "nombre": "Peso Muerto",
+    "descripcion": "Levanta peso desde el piso",
+    "categoriaId": "gym",
+    "musculos": [
+      "glúteos",
+      "isquiotibiales"
+    ],
+    "musculosSecundarios": [
+      "espalda_baja",
+      "cuadriceps"
+    ],
+    "equipamiento": [
+      "barra"
+    ],
+    "dificultad": "avanzado",
+    "instrucciones": "1. La barra en el piso\n2. Piernas separadas\n3. Espalda recta al levantar\n4. Levanta con las piernas\n5. Baja controlado",
+    "repBase": 6,
+    "seriesBase": 4,
+    "patron": "cadera",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_piernas_007",
+    "nombre": "Peso Muerto Convencional",
+    "descripcion": "Variación clásica del peso muerto",
+    "categoriaId": "gym",
+    "musculos": [
+      "glúteos",
+      "isquiotibiales"
+    ],
+    "musculosSecundarios": [
+      "espalda_baja",
+      "trapecio"
+    ],
+    "equipamiento": [
+      "barra"
+    ],
+    "dificultad": "avanzado",
+    "instrucciones": "1. Pies estrechos\n2. Barra cerca del cuerpo\n3. Levanta explosivamente\n4. Caderas arriba primero\n5. Baja en orden inverso",
+    "repBase": 5,
+    "seriesBase": 4,
+    "patron": "cadera",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_piernas_008",
+    "nombre": "Hip Thrust",
+    "descripcion": "Empuje de cadera con peso",
+    "categoriaId": "gym",
+    "musculos": [
+      "glúteos"
+    ],
+    "musculosSecundarios": [
+      "isquiotibiales"
+    ],
+    "equipamiento": [
+      "barra",
+      "banco"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Espalda en el banco\n2. Barra sobre la cadera\n3. Pies en el piso\n4. Empuja cadera hacia arriba\n5. Contrae glúteos al máximo",
+    "repBase": 10,
+    "seriesBase": 3,
+    "patron": "cadera",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_piernas_009",
+    "nombre": "Patadas de Glúteos",
+    "descripcion": "Movimiento de patada hacia atrás",
+    "categoriaId": "gym",
+    "musculos": [
+      "glúteos"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [],
+    "dificultad": "principiante",
+    "instrucciones": "1. De rodillas y manos\n2. Lleva una pierna hacia atrás\n3. Contrae el glúteo al máximo\n4. Vuelve a la posición inicial\n5. Movimiento controlado",
+    "repBase": 15,
+    "seriesBase": 3,
+    "patron": "gluteo",
+    "tipo": "aislamiento",
+    "entorno": "casa",
+    "prioridad": 3
+  },
+  {
+    "id": "gym_piernas_010",
+    "nombre": "Sentadilla Búlgara",
+    "descripcion": "Sentadilla unilateral con pierna atrás en banco",
+    "categoriaId": "gym",
+    "musculos": [
+      "cuadriceps",
+      "glúteos"
+    ],
+    "musculosSecundarios": [
+      "isquiotibiales"
+    ],
+    "equipamiento": [
+      "banco"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Una pierna en el banco atrás\n2. Pierna delantera avanzada\n3. Baja flexionando rodilla delantera\n4. Sube con fuerza\n5. Cambiar de pierna",
+    "repBase": 10,
+    "seriesBase": 3,
+    "patron": "rodilla",
+    "tipo": "compuesto",
+    "entorno": "ambos",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_piernas_011",
+    "nombre": "Flexión de Isquiotibiales",
+    "descripcion": "Flexiona las piernas en la máquina",
+    "categoriaId": "gym",
+    "musculos": [
+      "isquiotibiales"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "maquina_flexion"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Acuéstate boca abajo\n2. Tobillos bajo la almohadilla\n3. Flexiona hacia arriba\n4. Siente los isquiotibiales\n5. Baja controlado",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "isquios",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_piernas_012",
+    "nombre": "Máquina de Isquiotibiales Sentado",
+    "descripcion": "Máquina de flexión isquiotibial sentado",
+    "categoriaId": "gym",
+    "musculos": [
+      "isquiotibiales"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "maquina_isquios"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Siéntate en la máquina\n2. Tobillos bajo la almohadilla\n3. Flexiona hacia ti\n4. Contrae los isquiotibiales\n5. Extiende lentamente",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "isquios",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_piernas_013",
+    "nombre": "Estocadas",
+    "descripcion": "Movimiento de estocada con peso corporal",
+    "categoriaId": "gym",
+    "musculos": [
+      "cuadriceps",
+      "glúteos"
+    ],
+    "musculosSecundarios": [
+      "isquiotibiales"
+    ],
+    "equipamiento": [],
+    "dificultad": "intermedio",
+    "instrucciones": "1. De pie con pies juntos\n2. Da un paso hacia adelante\n3. Baja flexionando las rodillas\n4. Ambas rodillas a 90°\n5. Vuelve a posición inicial",
+    "repBase": 10,
+    "seriesBase": 3,
+    "patron": "rodilla",
+    "tipo": "compuesto",
+    "entorno": "casa",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_piernas_014",
+    "nombre": "Estocadas con Mancuernas",
+    "descripcion": "Estocadas con mancuernas",
+    "categoriaId": "gym",
+    "musculos": [
+      "cuadriceps",
+      "glúteos"
+    ],
+    "musculosSecundarios": [
+      "isquiotibiales"
+    ],
+    "equipamiento": [
+      "mancuernas"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. De pie con mancuernas\n2. Da un paso adelante\n3. Baja flexionando rodillas\n4. Mayor desafío con peso\n5. Vuelve a la posición inicial",
+    "repBase": 10,
+    "seriesBase": 3,
+    "patron": "rodilla",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_piernas_015",
+    "nombre": "Prensa 45°",
+    "descripcion": "Máquina de prensa a 45 grados",
+    "categoriaId": "gym",
+    "musculos": [
+      "cuadriceps",
+      "glúteos"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "maquina_prensa_45"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Siéntate en la máquina\n2. Pies en la plataforma\n3. Extiende las piernas\n4. No bloquees rodillas\n5. Baja controlado",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "rodilla",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_piernas_016",
+    "nombre": "Sentadilla en Smith",
+    "descripcion": "Sentadilla en máquina Smith",
+    "categoriaId": "gym",
+    "musculos": [
+      "cuadriceps"
+    ],
+    "musculosSecundarios": [
+      "glúteos"
+    ],
+    "equipamiento": [
+      "maquina_smith"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Barra en los hombros (máquina Smith)\n2. Pies adelante de la barra\n3. Baja flexionando rodillas\n4. Máquina guía el movimiento\n5. Sube controlado",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "rodilla",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_piernas_017",
+    "nombre": "Desplante Lateral",
+    "descripcion": "Movimiento lateral con peso",
+    "categoriaId": "gym",
+    "musculos": [
+      "cuadriceps",
+      "glúteos"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "mancuernas"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. De pie con mancuernas\n2. Paso lateral grande\n3. Baja flexionando esa rodilla\n4. Otra pierna estirada\n5. Vuelve a centro",
+    "repBase": 10,
+    "seriesBase": 3,
+    "patron": "rodilla",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 3
+  },
+  {
+    "id": "gym_piernas_018",
+    "nombre": "Máquina de Aductores",
+    "descripcion": "Máquina para aductores (aductores)",
+    "categoriaId": "gym",
+    "musculos": [
+      "aductores"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "maquina_aductores"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Siéntate en la máquina\n2. Piernas abiertas\n3. Tira las piernas hacia dentro\n4. Contrae los aductores\n5. Vuelve lentamente",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "aductor",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 3
+  },
+  {
+    "id": "gym_piernas_019",
+    "nombre": "Máquina de Abductores",
+    "descripcion": "Máquina para abductores (separar piernas)",
+    "categoriaId": "gym",
+    "musculos": [
+      "abductores"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "maquina_abductores"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Siéntate en la máquina\n2. Piernas juntas\n3. Abre las piernas\n4. Contrae los abductores\n5. Vuelve controlado",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "abductor",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 3
+  },
+  {
+    "id": "gym_piernas_020",
+    "nombre": "Sentadillas Saltadas",
+    "descripcion": "Sentadilla con salto explosivo",
+    "categoriaId": "gym",
+    "musculos": [
+      "cuadriceps",
+      "glúteos"
+    ],
+    "musculosSecundarios": [
+      "pantorrillas"
+    ],
+    "equipamiento": [],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Baja en sentadilla\n2. Salta explosivamente\n3. Cae suavemente\n4. Repite sin pausa\n5. Máximo esfuerzo",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "rodilla",
+    "tipo": "compuesto",
+    "entorno": "casa",
+    "prioridad": 3
+  },
+  {
+    "id": "gym_pantorrillas_001",
+    "nombre": "Elevación de Talones de Pie",
+    "descripcion": "Levanta los talones de pie",
+    "categoriaId": "gym",
+    "musculos": [
+      "pantorrillas"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [],
+    "dificultad": "principiante",
+    "instrucciones": "1. De pie con pies juntos\n2. Levanta los talones\n3. Sube sobre las puntas\n4. Contrae las pantorrillas\n5. Baja controlado",
+    "repBase": 15,
+    "seriesBase": 3,
+    "patron": "gemelo",
+    "tipo": "aislamiento",
+    "entorno": "casa",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_pantorrillas_002",
+    "nombre": "Elevación de Talones en Máquina",
+    "descripcion": "Máquina de elevación de pantorrillas",
+    "categoriaId": "gym",
+    "musculos": [
+      "pantorrillas"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "maquina_pantorrillas"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Siéntate en la máquina\n2. Pies en la plataforma\n3. Levanta los talones\n4. Mayor rango de movimiento\n5. Baja lentamente",
+    "repBase": 15,
+    "seriesBase": 3,
+    "patron": "gemelo",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_pantorrillas_003",
+    "nombre": "Elevación de Talones Sentado",
+    "descripcion": "Elevación sentado con peso",
+    "categoriaId": "gym",
+    "musculos": [
+      "pantorrillas"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "barra",
+      "banco"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Siéntate con barra en los muslos\n2. Pies en el piso\n3. Levanta los talones\n4. Máxima contracción\n5. Baja controlado",
+    "repBase": 15,
+    "seriesBase": 3,
+    "patron": "gemelo",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_core_001",
+    "nombre": "Plancha",
+    "descripcion": "Mantén la posición de plancha",
+    "categoriaId": "gym",
+    "musculos": [
+      "core"
+    ],
+    "musculosSecundarios": [
+      "espalda_baja"
+    ],
+    "equipamiento": [],
+    "dificultad": "principiante",
+    "instrucciones": "1. Posición de flexión\n2. Apoyos en antebrazos\n3. Cuerpo completamente recto\n4. Contrae abdominales\n5. Mantén 30-60 segundos",
+    "repBase": 45,
+    "seriesBase": 3,
+    "patron": "core",
+    "tipo": "aislamiento",
+    "entorno": "ambos",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_core_002",
+    "nombre": "Plancha Lateral",
+    "descripcion": "Mantén posición lateral de plancha",
+    "categoriaId": "gym",
+    "musculos": [
+      "core",
+      "oblicuos"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [],
+    "dificultad": "principiante",
+    "instrucciones": "1. Acuéstate de lado\n2. Apoya en antebrazo\n3. Levanta la cadera\n4. Cuerpo recto\n5. Mantén 30 segundos",
+    "repBase": 30,
+    "seriesBase": 2,
+    "patron": "core",
+    "tipo": "aislamiento",
+    "entorno": "ambos",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_core_003",
+    "nombre": "Abdominales",
+    "descripcion": "Flexión de abdomen acostado",
+    "categoriaId": "gym",
+    "musculos": [
+      "core"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [],
+    "dificultad": "principiante",
+    "instrucciones": "1. Acuéstate boca arriba\n2. Rodillas flexionadas\n3. Manos detrás de la cabeza\n4. Sube hacia adelante\n5. Baja controlado",
+    "repBase": 15,
+    "seriesBase": 3,
+    "patron": "core",
+    "tipo": "aislamiento",
+    "entorno": "casa",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_core_004",
+    "nombre": "Giro Ruso",
+    "descripcion": "Movimiento de rotación de core",
+    "categoriaId": "gym",
+    "musculos": [
+      "core",
+      "oblicuos"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "disco_pesa"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Siéntate con peso\n2. Levanta los pies\n3. Gira hacia un lado\n4. Mantén un segundo\n5. Gira al otro lado",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "oblicuo",
+    "tipo": "aislamiento",
+    "entorno": "ambos",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_core_005",
+    "nombre": "Mountain Climbers",
+    "descripcion": "Movimiento de escalada en flexión",
+    "categoriaId": "gym",
+    "musculos": [
+      "core",
+      "pecho"
+    ],
+    "musculosSecundarios": [
+      "cuadriceps"
+    ],
+    "equipamiento": [],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Posición de flexión\n2. Lleva rodillas al pecho alternadamente\n3. Movimiento rápido\n4. Mantén core tenso\n5. Sigue el ritmo",
+    "repBase": 20,
+    "seriesBase": 3,
+    "patron": "core",
+    "tipo": "compuesto",
+    "entorno": "casa",
+    "prioridad": 3
+  },
+  {
+    "id": "gym_core_006",
+    "nombre": "Abdominales en Máquina",
+    "descripcion": "Máquina de abdominales",
+    "categoriaId": "gym",
+    "musculos": [
+      "core"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "maquina_abdominales"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Siéntate en la máquina\n2. Agarra los mangos\n3. Flexiona hacia adelante\n4. Contrae abdominales\n5. Vuelve lentamente",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "core",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_core_007",
+    "nombre": "Crunches Declinado",
+    "descripcion": "Abdominales en banco declinado",
+    "categoriaId": "gym",
+    "musculos": [
+      "core"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "banco_declinado"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Acuéstate en banco declinado\n2. Pies fijos\n3. Flexiona hacia adelante\n4. Máxima contracción\n5. Baja controlado",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "core",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_core_008",
+    "nombre": "Levantamiento de Piernas",
+    "descripcion": "Levanta las piernas acostado",
+    "categoriaId": "gym",
+    "musculos": [
+      "core"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [],
+    "dificultad": "principiante",
+    "instrucciones": "1. Acuéstate boca arriba\n2. Piernas estiradas\n3. Levanta hasta 90°\n4. Baja sin tocar el piso\n5. Movimiento controlado",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "core",
+    "tipo": "aislamiento",
+    "entorno": "ambos",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_core_009",
+    "nombre": "Cable Crunch",
+    "descripcion": "Abdominales en polea",
+    "categoriaId": "gym",
+    "musculos": [
+      "core"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "polea",
+      "cuerda"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. De rodillas frente a la polea\n2. Agarra la cuerda\n3. Flexiona hacia adelante\n4. Contrae abdominales\n5. Vuelve controlado",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "core",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_isquios_001",
+    "nombre": "Peso Muerto Rumano con Mancuernas",
+    "descripcion": "Bisagra de cadera con mancuernas, tensión constante en el femoral",
+    "categoriaId": "gym",
+    "musculos": [
+      "isquiotibiales"
+    ],
+    "musculosSecundarios": [
+      "glúteos",
+      "espalda_baja"
+    ],
+    "equipamiento": [
+      "mancuernas"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. De pie con una mancuerna en cada mano frente a los muslos\n2. Rodillas ligeramente flexionadas y fijas\n3. Lleva la cadera atrás bajando las mancuernas pegadas a la pierna\n4. Baja hasta notar tirón en la parte trasera del muslo\n5. Sube apretando los glúteos",
+    "repBase": 10,
+    "seriesBase": 4,
+    "patron": "cadera",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_isquios_002",
+    "nombre": "Buenos Días",
+    "descripcion": "Bisagra de cadera con barra en la espalda",
+    "categoriaId": "gym",
+    "musculos": [
+      "isquiotibiales"
+    ],
+    "musculosSecundarios": [
+      "espalda_baja",
+      "glúteos"
+    ],
+    "equipamiento": [
+      "barra"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Coloca la barra sobre los trapecios como en sentadilla\n2. Rodillas ligeramente flexionadas\n3. Inclina el torso hacia delante llevando la cadera atrás\n4. Baja hasta que el torso quede casi paralelo al suelo\n5. Vuelve apretando glúteos. Usa poco peso al principio",
+    "repBase": 10,
+    "seriesBase": 3,
+    "patron": "cadera",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_isquios_003",
+    "nombre": "Curl Nórdico",
+    "descripcion": "Flexión de rodilla frenando el descenso con el femoral",
+    "categoriaId": "gym",
+    "musculos": [
+      "isquiotibiales"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [],
+    "dificultad": "avanzado",
+    "instrucciones": "1. De rodillas con los tobillos sujetos por un compañero o bajo un soporte\n2. Mantén el cuerpo recto desde rodillas a hombros\n3. Déjate caer hacia delante lo más lento que puedas\n4. Amortigua con las manos al final\n5. Empuja para volver arriba",
+    "repBase": 6,
+    "seriesBase": 3,
+    "patron": "isquios",
+    "tipo": "compuesto",
+    "entorno": "casa",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_isquios_004",
+    "nombre": "Peso Muerto a Una Pierna",
+    "descripcion": "Bisagra de cadera unilateral, trabaja también el equilibrio",
+    "categoriaId": "gym",
+    "musculos": [
+      "isquiotibiales"
+    ],
+    "musculosSecundarios": [
+      "glúteos",
+      "core"
+    ],
+    "equipamiento": [
+      "mancuerna"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. De pie sobre una pierna con la mancuerna en la mano contraria\n2. Baja el torso mientras la pierna libre sube hacia atrás\n3. Mantén la espalda recta y la cadera nivelada\n4. Baja hasta que el torso esté paralelo al suelo\n5. Vuelve controlando. Cambia de pierna",
+    "repBase": 10,
+    "seriesBase": 3,
+    "patron": "cadera",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_isquios_005",
+    "nombre": "Peso Muerto Sumo",
+    "descripcion": "Peso muerto con piernas abiertas, más aductor y glúteo",
+    "categoriaId": "gym",
+    "musculos": [
+      "isquiotibiales",
+      "glúteos"
+    ],
+    "musculosSecundarios": [
+      "aductores",
+      "cuadriceps"
+    ],
+    "equipamiento": [
+      "barra"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Colócate con los pies muy abiertos y las puntas hacia fuera\n2. Agarra la barra por dentro de las rodillas\n3. Pecho arriba y espalda recta\n4. Empuja el suelo con los pies para levantar\n5. Baja controlando",
+    "repBase": 8,
+    "seriesBase": 4,
+    "patron": "cadera",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_isquios_006",
+    "nombre": "Curl Femoral de Pie en Polea",
+    "descripcion": "Aislamiento del femoral una pierna cada vez",
+    "categoriaId": "gym",
+    "musculos": [
+      "isquiotibiales"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "polea"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Sujeta la tobillera de la polea baja en un tobillo\n2. Agárrate a la máquina para estabilizarte\n3. Flexiona la rodilla llevando el talón al glúteo\n4. Aprieta arriba un segundo\n5. Baja despacio",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "isquios",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_isquios_007",
+    "nombre": "Puente de Glúteos",
+    "descripcion": "Extensión de cadera tumbado, sin material",
+    "categoriaId": "gym",
+    "musculos": [
+      "glúteos"
+    ],
+    "musculosSecundarios": [
+      "isquiotibiales",
+      "core"
+    ],
+    "equipamiento": [],
+    "dificultad": "principiante",
+    "instrucciones": "1. Túmbate boca arriba con las rodillas flexionadas\n2. Pies apoyados a la anchura de la cadera\n3. Empuja con los talones y sube la cadera\n4. Aprieta los glúteos arriba dos segundos\n5. Baja sin llegar a tocar el suelo",
+    "repBase": 15,
+    "seriesBase": 3,
+    "patron": "cadera",
+    "tipo": "compuesto",
+    "entorno": "casa",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_isquios_008",
+    "nombre": "Hip Thrust a Una Pierna",
+    "descripcion": "Empuje de cadera unilateral con el hombro apoyado",
+    "categoriaId": "gym",
+    "musculos": [
+      "glúteos"
+    ],
+    "musculosSecundarios": [
+      "isquiotibiales"
+    ],
+    "equipamiento": [
+      "banco"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Apoya la espalda alta en un banco\n2. Un pie en el suelo, la otra pierna levantada\n3. Empuja con el talón subiendo la cadera\n4. Aprieta el glúteo arriba\n5. Baja controlando y cambia de pierna",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "cadera",
+    "tipo": "compuesto",
+    "entorno": "ambos",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_pantorrillas_004",
+    "nombre": "Elevación de Talones en Prensa",
+    "descripcion": "Gemelo con carga alta en la máquina de prensa",
+    "categoriaId": "gym",
+    "musculos": [
+      "pantorrillas"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "maquina_prensa"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Siéntate en la prensa y apoya solo las puntas de los pies\n2. Baja los talones todo lo que puedas\n3. Empuja con las puntas hasta la máxima extensión\n4. Aprieta arriba un segundo\n5. Baja despacio",
+    "repBase": 15,
+    "seriesBase": 4,
+    "patron": "gemelo",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_pantorrillas_005",
+    "nombre": "Elevación de Talones a Una Pierna",
+    "descripcion": "Gemelo unilateral, más rango y más intensidad",
+    "categoriaId": "gym",
+    "musculos": [
+      "pantorrillas"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [],
+    "dificultad": "principiante",
+    "instrucciones": "1. De pie sobre un escalón con una sola pierna\n2. Sujétate a una pared para el equilibrio\n3. Baja el talón por debajo del escalón\n4. Sube hasta ponerte de puntillas\n5. Cambia de pierna",
+    "repBase": 15,
+    "seriesBase": 3,
+    "patron": "gemelo",
+    "tipo": "aislamiento",
+    "entorno": "casa",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_pantorrillas_006",
+    "nombre": "Elevación de Talones con Mancuernas",
+    "descripcion": "Gemelo de pie con mancuernas en las manos",
+    "categoriaId": "gym",
+    "musculos": [
+      "pantorrillas"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "mancuernas"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. De pie con una mancuerna en cada mano\n2. Puntas de los pies sobre un disco o escalón\n3. Baja los talones al máximo\n4. Sube de puntillas apretando\n5. Controla la bajada",
+    "repBase": 15,
+    "seriesBase": 3,
+    "patron": "gemelo",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_oblicuos_001",
+    "nombre": "Bicicleta Abdominal",
+    "descripcion": "Rotación alterna tumbado, muy exigente para el oblicuo",
+    "categoriaId": "gym",
+    "musculos": [
+      "oblicuos",
+      "core"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [],
+    "dificultad": "principiante",
+    "instrucciones": "1. Túmbate boca arriba con las manos en la nuca\n2. Eleva los hombros y las piernas\n3. Lleva el codo derecho a la rodilla izquierda\n4. Alterna en un movimiento continuo de pedaleo\n5. No tires del cuello con las manos",
+    "repBase": 20,
+    "seriesBase": 3,
+    "patron": "oblicuo",
+    "tipo": "aislamiento",
+    "entorno": "casa",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_oblicuos_002",
+    "nombre": "Leñador en Polea",
+    "descripcion": "Rotación de tronco en diagonal contra la polea",
+    "categoriaId": "gym",
+    "musculos": [
+      "oblicuos"
+    ],
+    "musculosSecundarios": [
+      "core"
+    ],
+    "equipamiento": [
+      "polea",
+      "cuerda"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Coloca la polea arriba y agarra el asa con las dos manos\n2. De lado a la máquina, brazos estirados\n3. Tira en diagonal hacia la cadera contraria\n4. Gira desde el tronco, no desde los brazos\n5. Vuelve controlando y cambia de lado",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "oblicuo",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_oblicuos_003",
+    "nombre": "Inclinación Lateral con Mancuerna",
+    "descripcion": "Flexión lateral de tronco con peso a un lado",
+    "categoriaId": "gym",
+    "musculos": [
+      "oblicuos"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "mancuerna"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. De pie con una mancuerna en una mano\n2. La otra mano en la nuca\n3. Inclínate hacia el lado de la mancuerna\n4. Vuelve al centro apretando el costado contrario\n5. Termina la serie y cambia de lado",
+    "repBase": 15,
+    "seriesBase": 3,
+    "patron": "oblicuo",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_oblicuos_004",
+    "nombre": "Plancha con Rotación de Cadera",
+    "descripcion": "Plancha frontal tocando el suelo con la cadera alternando",
+    "categoriaId": "gym",
+    "musculos": [
+      "oblicuos",
+      "core"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Colócate en plancha sobre los antebrazos\n2. Gira la cadera hasta casi rozar el suelo con un lado\n3. Vuelve al centro\n4. Repite al otro lado\n5. Mantén los hombros quietos",
+    "repBase": 16,
+    "seriesBase": 3,
+    "patron": "oblicuo",
+    "tipo": "aislamiento",
+    "entorno": "casa",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_antebrazo_001",
+    "nombre": "Curl de Muñeca con Barra",
+    "descripcion": "Flexión de muñeca sentado, cara interna del antebrazo",
+    "categoriaId": "gym",
+    "musculos": [
+      "antebrazo"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "barra",
+      "banco"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Siéntate y apoya los antebrazos en los muslos\n2. Palmas hacia arriba, muñecas fuera de la rodilla\n3. Deja bajar la barra abriendo los dedos\n4. Cierra y sube flexionando solo la muñeca\n5. Movimiento corto y controlado",
+    "repBase": 15,
+    "seriesBase": 3,
+    "patron": "antebrazo",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_antebrazo_002",
+    "nombre": "Curl de Muñeca Inverso",
+    "descripcion": "Extensión de muñeca, cara externa del antebrazo",
+    "categoriaId": "gym",
+    "musculos": [
+      "antebrazo"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "barra",
+      "banco"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Igual que el curl de muñeca pero con las palmas hacia abajo\n2. Antebrazos apoyados en los muslos\n3. Baja la barra dejando caer la muñeca\n4. Sube el dorso de la mano hacia ti\n5. Usa poco peso, es un músculo pequeño",
+    "repBase": 15,
+    "seriesBase": 3,
+    "patron": "antebrazo",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 3
+  },
+  {
+    "id": "gym_antebrazo_003",
+    "nombre": "Paseo del Granjero",
+    "descripcion": "Caminar con peso máximo en las manos, agarre y core",
+    "categoriaId": "gym",
+    "musculos": [
+      "antebrazo"
+    ],
+    "musculosSecundarios": [
+      "trapecio",
+      "core"
+    ],
+    "equipamiento": [
+      "mancuernas"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Coge una mancuerna pesada en cada mano\n2. Ponte recto, hombros atrás y pecho arriba\n3. Camina con pasos cortos y firmes\n4. Aguanta hasta que el agarre falle\n5. Deja las mancuernas con control",
+    "repBase": 40,
+    "seriesBase": 3,
+    "patron": "antebrazo",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_antebrazo_004",
+    "nombre": "Curl Inverso con Barra",
+    "descripcion": "Curl con agarre prono, braquial y antebrazo",
+    "categoriaId": "gym",
+    "musculos": [
+      "antebrazo",
+      "biceps"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "barra"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Agarra la barra con las palmas hacia abajo\n2. Codos pegados al cuerpo\n3. Sube la barra flexionando los codos\n4. Aprieta arriba\n5. Baja despacio",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "antebrazo",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_aductores_001",
+    "nombre": "Sentadilla Sumo con Mancuerna",
+    "descripcion": "Sentadilla abierta que carga el aductor",
+    "categoriaId": "gym",
+    "musculos": [
+      "aductores",
+      "cuadriceps"
+    ],
+    "musculosSecundarios": [
+      "glúteos"
+    ],
+    "equipamiento": [
+      "mancuerna"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Pies muy abiertos y puntas hacia fuera\n2. Sujeta una mancuerna con las dos manos entre las piernas\n3. Baja manteniendo la espalda recta\n4. Las rodillas siguen la dirección de las puntas\n5. Sube empujando con los talones",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "aductor",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_aductores_002",
+    "nombre": "Zancada Lateral",
+    "descripcion": "Desplazamiento lateral con carga en el aductor",
+    "categoriaId": "gym",
+    "musculos": [
+      "aductores"
+    ],
+    "musculosSecundarios": [
+      "cuadriceps",
+      "glúteos"
+    ],
+    "equipamiento": [],
+    "dificultad": "principiante",
+    "instrucciones": "1. De pie con los pies juntos\n2. Da un paso largo hacia el lado\n3. Flexiona esa pierna manteniendo la otra estirada\n4. Baja hasta notar estiramiento en la ingle\n5. Empuja para volver al centro",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "aductor",
+    "tipo": "compuesto",
+    "entorno": "casa",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_abductores_001",
+    "nombre": "Abducción de Cadera en Polea",
+    "descripcion": "Separación de pierna contra la resistencia de la polea",
+    "categoriaId": "gym",
+    "musculos": [
+      "abductores"
+    ],
+    "musculosSecundarios": [
+      "glúteos"
+    ],
+    "equipamiento": [
+      "polea"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Sujeta la tobillera de la polea baja al tobillo externo\n2. Agárrate a la máquina\n3. Separa la pierna hacia fuera sin girar la cadera\n4. Aprieta arriba\n5. Vuelve despacio",
+    "repBase": 15,
+    "seriesBase": 3,
+    "patron": "abductor",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_abductores_002",
+    "nombre": "Elevación Lateral de Pierna",
+    "descripcion": "Abductor tumbado de lado, sin material",
+    "categoriaId": "gym",
+    "musculos": [
+      "abductores"
+    ],
+    "musculosSecundarios": [
+      "glúteos"
+    ],
+    "equipamiento": [],
+    "dificultad": "principiante",
+    "instrucciones": "1. Túmbate de lado con el cuerpo alineado\n2. Apoya la cabeza en el brazo de abajo\n3. Sube la pierna de arriba sin girar la cadera\n4. Aguanta un segundo arriba\n5. Baja sin apoyar y repite",
+    "repBase": 20,
+    "seriesBase": 3,
+    "patron": "abductor",
+    "tipo": "aislamiento",
+    "entorno": "casa",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_lumbar_001",
+    "nombre": "Hiperextensiones",
+    "descripcion": "Extensión de tronco en el banco romano",
+    "categoriaId": "gym",
+    "musculos": [
+      "espalda_baja"
+    ],
+    "musculosSecundarios": [
+      "glúteos",
+      "isquiotibiales"
+    ],
+    "equipamiento": [
+      "banco"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Colócate en el banco con la cadera apoyada\n2. Cruza los brazos sobre el pecho\n3. Baja el torso doblando por la cadera\n4. Sube hasta alinear el cuerpo, sin arquear de más\n5. Controla todo el recorrido",
+    "repBase": 15,
+    "seriesBase": 3,
+    "patron": "lumbar",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_lumbar_002",
+    "nombre": "Superman",
+    "descripcion": "Extensión lumbar tumbado boca abajo",
+    "categoriaId": "gym",
+    "musculos": [
+      "espalda_baja"
+    ],
+    "musculosSecundarios": [
+      "glúteos"
+    ],
+    "equipamiento": [],
+    "dificultad": "principiante",
+    "instrucciones": "1. Túmbate boca abajo con los brazos estirados al frente\n2. Sube a la vez brazos, pecho y piernas\n3. Aguanta dos segundos arriba\n4. Baja despacio\n5. Mira al suelo para no forzar el cuello",
+    "repBase": 15,
+    "seriesBase": 3,
+    "patron": "lumbar",
+    "tipo": "aislamiento",
+    "entorno": "casa",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_lumbar_003",
+    "nombre": "Extensión Lumbar en Máquina",
+    "descripcion": "Extensión de espalda baja con carga regulable",
+    "categoriaId": "gym",
+    "musculos": [
+      "espalda_baja"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "maquina_espalda"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Siéntate y ajusta el respaldo a tu espalda baja\n2. Cruza los brazos sobre el pecho\n3. Empuja hacia atrás extendiendo el tronco\n4. Aprieta al final del recorrido\n5. Vuelve controlando",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "lumbar",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_trapecio_001",
+    "nombre": "Encogimientos en Máquina",
+    "descripcion": "Trapecio con recorrido guiado",
+    "categoriaId": "gym",
+    "musculos": [
+      "trapecio"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "maquina_smith"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Coloca la barra a la altura de los muslos\n2. Agárrala con las manos a la anchura de los hombros\n3. Encoge los hombros hacia las orejas\n4. Aprieta arriba un segundo\n5. Baja despacio sin girar los hombros",
+    "repBase": 15,
+    "seriesBase": 3,
+    "patron": "trapecio",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_trapecio_002",
+    "nombre": "Remo al Mentón con Polea",
+    "descripcion": "Tirón vertical corto para trapecio y deltoides lateral",
+    "categoriaId": "gym",
+    "musculos": [
+      "trapecio",
+      "hombros"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "polea",
+      "barra"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Agarra la barra de la polea baja con las manos juntas\n2. Tira hacia arriba pegando la barra al cuerpo\n3. Los codos van por encima de las manos\n4. Sube hasta el pecho, no hasta la barbilla\n5. Baja controlando",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "trapecio",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 3
+  },
+  {
+    "id": "gym_casa_001",
+    "nombre": "Flexiones Diamante",
+    "descripcion": "Flexiones con las manos juntas, mucho tríceps",
+    "categoriaId": "gym",
+    "musculos": [
+      "triceps"
+    ],
+    "musculosSecundarios": [
+      "pecho",
+      "hombros"
+    ],
+    "equipamiento": [],
+    "dificultad": "intermedio",
+    "instrucciones": "1. En posición de flexión, junta las manos formando un rombo\n2. Baja el pecho hacia las manos\n3. Mantén los codos cerca del cuerpo\n4. Empuja hasta estirar los brazos\n5. Cuerpo recto todo el rato",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "empuje_horizontal",
+    "tipo": "compuesto",
+    "entorno": "casa",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_casa_002",
+    "nombre": "Flexiones Declinadas",
+    "descripcion": "Flexiones con los pies elevados, más pecho superior",
+    "categoriaId": "gym",
+    "musculos": [
+      "pecho"
+    ],
+    "musculosSecundarios": [
+      "hombros",
+      "triceps"
+    ],
+    "equipamiento": [],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Pon los pies sobre una silla o banco\n2. Manos en el suelo algo más abiertas que los hombros\n3. Baja el pecho hasta casi tocar\n4. Empuja hasta arriba\n5. No dejes caer la cadera",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "empuje_horizontal",
+    "tipo": "compuesto",
+    "entorno": "casa",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_casa_003",
+    "nombre": "Fondos entre Sillas",
+    "descripcion": "Fondos de tríceps usando dos apoyos",
+    "categoriaId": "gym",
+    "musculos": [
+      "triceps"
+    ],
+    "musculosSecundarios": [
+      "pecho",
+      "hombros"
+    ],
+    "equipamiento": [],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Apoya las manos en dos sillas firmes a los lados\n2. Sostén el cuerpo con los brazos estirados\n3. Baja doblando los codos hacia atrás\n4. Baja hasta formar 90 grados\n5. Empuja para subir",
+    "repBase": 10,
+    "seriesBase": 3,
+    "patron": "empuje_vertical",
+    "tipo": "compuesto",
+    "entorno": "casa",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_casa_004",
+    "nombre": "Dominadas Australianas",
+    "descripcion": "Remo horizontal con el propio peso bajo una barra baja",
+    "categoriaId": "gym",
+    "musculos": [
+      "espalda_dorsal"
+    ],
+    "musculosSecundarios": [
+      "biceps",
+      "core"
+    ],
+    "equipamiento": [],
+    "dificultad": "principiante",
+    "instrucciones": "1. Colócate bajo una barra a la altura de la cadera\n2. Agárrala y cuelga con el cuerpo recto y los talones apoyados\n3. Tira llevando el pecho a la barra\n4. Aprieta las escápulas arriba\n5. Baja controlando",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "tiron_horizontal",
+    "tipo": "compuesto",
+    "entorno": "casa",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_casa_005",
+    "nombre": "Pike Push Up",
+    "descripcion": "Flexión con la cadera alta, trabaja el hombro",
+    "categoriaId": "gym",
+    "musculos": [
+      "hombros"
+    ],
+    "musculosSecundarios": [
+      "triceps"
+    ],
+    "equipamiento": [],
+    "dificultad": "intermedio",
+    "instrucciones": "1. En posición de flexión, sube la cadera formando una uve invertida\n2. Baja la cabeza hacia el suelo entre las manos\n3. Los codos van hacia atrás\n4. Empuja hasta estirar los brazos\n5. Cuanto más vertical, más difícil",
+    "repBase": 10,
+    "seriesBase": 3,
+    "patron": "empuje_vertical",
+    "tipo": "compuesto",
+    "entorno": "casa",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_casa_006",
+    "nombre": "Zancadas Caminando",
+    "descripcion": "Zancadas avanzando, pierna completa",
+    "categoriaId": "gym",
+    "musculos": [
+      "cuadriceps",
+      "glúteos"
+    ],
+    "musculosSecundarios": [
+      "isquiotibiales"
+    ],
+    "equipamiento": [],
+    "dificultad": "principiante",
+    "instrucciones": "1. De pie, da un paso largo hacia delante\n2. Baja hasta que la rodilla de atrás casi toque el suelo\n3. Empuja con la pierna de delante para avanzar\n4. Da el siguiente paso con la otra pierna\n5. Mantén el torso recto",
+    "repBase": 20,
+    "seriesBase": 3,
+    "patron": "rodilla",
+    "tipo": "compuesto",
+    "entorno": "casa",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_casa_007",
+    "nombre": "Hollow Body Hold",
+    "descripcion": "Isométrico de core, base de la gimnasia",
+    "categoriaId": "gym",
+    "musculos": [
+      "core"
+    ],
+    "musculosSecundarios": [
+      "oblicuos"
+    ],
+    "equipamiento": [],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Túmbate boca arriba con los brazos estirados tras la cabeza\n2. Pega la zona lumbar al suelo\n3. Sube ligeramente hombros y piernas\n4. Forma una banana con el cuerpo\n5. Aguanta respirando",
+    "repBase": 30,
+    "seriesBase": 3,
+    "patron": "core",
+    "tipo": "aislamiento",
+    "entorno": "casa",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_casa_008",
+    "nombre": "Sentadilla Búlgara sin Peso",
+    "descripcion": "Sentadilla a una pierna con el pie trasero elevado",
+    "categoriaId": "gym",
+    "musculos": [
+      "cuadriceps",
+      "glúteos"
+    ],
+    "musculosSecundarios": [
+      "isquiotibiales"
+    ],
+    "equipamiento": [],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Pon el empeine de un pie sobre una silla detrás de ti\n2. La otra pierna un paso por delante\n3. Baja doblando la rodilla de delante\n4. Baja hasta 90 grados\n5. Sube empujando con el talón",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "rodilla",
+    "tipo": "compuesto",
+    "entorno": "casa",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_extra_001",
+    "nombre": "Press Arnold",
+    "descripcion": "Press de hombro con giro de muñeca, cubre las tres cabezas",
+    "categoriaId": "gym",
+    "musculos": [
+      "hombros"
+    ],
+    "musculosSecundarios": [
+      "triceps"
+    ],
+    "equipamiento": [
+      "mancuernas",
+      "banco"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Sentado, empieza con las palmas mirando hacia ti a la altura del pecho\n2. Sube girando las muñecas hasta acabar con las palmas al frente\n3. Estira sin bloquear los codos\n4. Baja invirtiendo el giro\n5. Controla todo el recorrido",
+    "repBase": 10,
+    "seriesBase": 4,
+    "patron": "empuje_vertical",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_extra_002",
+    "nombre": "Pullover con Mancuerna",
+    "descripcion": "Apertura sobre la cabeza tumbado, dorsal y pecho",
+    "categoriaId": "gym",
+    "musculos": [
+      "espalda_dorsal",
+      "pecho"
+    ],
+    "musculosSecundarios": [
+      "triceps"
+    ],
+    "equipamiento": [
+      "mancuerna",
+      "banco"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Túmbate en el banco sujetando una mancuerna con las dos manos\n2. Brazos casi estirados sobre el pecho\n3. Baja la mancuerna por detrás de la cabeza\n4. Baja hasta notar el estiramiento del dorsal\n5. Vuelve al punto de partida",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "tiron_vertical",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_extra_003",
+    "nombre": "Jalón con Agarre Neutro",
+    "descripcion": "Jalón con las palmas enfrentadas, más dorsal y menos hombro",
+    "categoriaId": "gym",
+    "musculos": [
+      "espalda_dorsal"
+    ],
+    "musculosSecundarios": [
+      "biceps"
+    ],
+    "equipamiento": [
+      "maquina_jalon"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Coloca el agarre en uve o paralelo\n2. Siéntate y fija los muslos bajo el rodillo\n3. Tira llevando el agarre al pecho\n4. Aprieta las escápulas abajo\n5. Sube controlando sin soltar la tensión",
+    "repBase": 12,
+    "seriesBase": 4,
+    "patron": "tiron_vertical",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_extra_004",
+    "nombre": "Remo Renegado",
+    "descripcion": "Remo alterno en posición de plancha",
+    "categoriaId": "gym",
+    "musculos": [
+      "espalda_dorsal",
+      "core"
+    ],
+    "musculosSecundarios": [
+      "biceps"
+    ],
+    "equipamiento": [
+      "mancuernas"
+    ],
+    "dificultad": "avanzado",
+    "instrucciones": "1. En plancha alta sujetando una mancuerna en cada mano\n2. Pies algo separados para estabilizar\n3. Rema una mancuerna hacia la cadera\n4. Bájala y cambia de brazo\n5. No dejes que la cadera gire",
+    "repBase": 10,
+    "seriesBase": 3,
+    "patron": "tiron_horizontal",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 3
+  },
+  {
+    "id": "gym_extra_005",
+    "nombre": "Press Landmine",
+    "descripcion": "Press en diagonal con la barra anclada al suelo",
+    "categoriaId": "gym",
+    "musculos": [
+      "hombros"
+    ],
+    "musculosSecundarios": [
+      "pecho",
+      "triceps"
+    ],
+    "equipamiento": [
+      "barra"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Ancla un extremo de la barra en una esquina o soporte\n2. Sujeta el otro extremo a la altura del hombro\n3. Empuja hacia arriba y adelante en diagonal\n4. Estira sin bloquear\n5. Vuelve controlando",
+    "repBase": 10,
+    "seriesBase": 3,
+    "patron": "empuje_vertical",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_extra_006",
+    "nombre": "Extensión de Tríceps sobre la Cabeza en Polea",
+    "descripcion": "Tríceps en estiramiento máximo con la polea",
+    "categoriaId": "gym",
+    "musculos": [
+      "triceps"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "polea",
+      "cuerda"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. De espaldas a la polea alta con la cuerda tras la cabeza\n2. Codos apuntando al frente y pegados\n3. Estira los brazos hacia delante\n4. Aprieta al final\n5. Vuelve dejando que el tríceps se estire",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "triceps",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_extra_007",
+    "nombre": "Curl Araña",
+    "descripcion": "Curl con el pecho apoyado en banco inclinado",
+    "categoriaId": "gym",
+    "musculos": [
+      "biceps"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "mancuernas",
+      "banco_inclinado"
+    ],
+    "dificultad": "intermedio",
+    "instrucciones": "1. Túmbate boca abajo sobre un banco inclinado\n2. Deja colgar los brazos con las mancuernas\n3. Sube flexionando los codos sin moverlos\n4. Aprieta arriba\n5. Baja hasta estirar del todo",
+    "repBase": 12,
+    "seriesBase": 3,
+    "patron": "biceps",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 2
+  },
+  {
+    "id": "gym_extra_008",
+    "nombre": "Sentadilla Goblet",
+    "descripcion": "Sentadilla sujetando una mancuerna contra el pecho",
+    "categoriaId": "gym",
+    "musculos": [
+      "cuadriceps"
+    ],
+    "musculosSecundarios": [
+      "glúteos",
+      "core"
+    ],
+    "equipamiento": [
+      "mancuerna"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Sujeta una mancuerna vertical contra el pecho\n2. Pies a la anchura de los hombros\n3. Baja manteniendo el pecho arriba\n4. Baja hasta que los muslos queden paralelos\n5. Sube empujando con los talones",
+    "repBase": 12,
+    "seriesBase": 4,
+    "patron": "rodilla",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_extra_009",
+    "nombre": "Elevaciones Laterales en Polea",
+    "descripcion": "Deltoides lateral con tensión constante",
+    "categoriaId": "gym",
+    "musculos": [
+      "hombros"
+    ],
+    "musculosSecundarios": [],
+    "equipamiento": [
+      "polea"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. De lado a la polea baja, agarra el asa con la mano lejana\n2. Brazo cruzado por delante del cuerpo\n3. Sube el brazo hacia el lado hasta la altura del hombro\n4. Aprieta arriba\n5. Baja despacio",
+    "repBase": 15,
+    "seriesBase": 3,
+    "patron": "hombro_lateral",
+    "tipo": "aislamiento",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  },
+  {
+    "id": "gym_extra_010",
+    "nombre": "Remo con Mancuernas a Dos Manos",
+    "descripcion": "Remo bilateral inclinado, mucho volumen de espalda",
+    "categoriaId": "gym",
+    "musculos": [
+      "espalda_dorsal"
+    ],
+    "musculosSecundarios": [
+      "biceps",
+      "trapecio"
+    ],
+    "equipamiento": [
+      "mancuernas"
+    ],
+    "dificultad": "principiante",
+    "instrucciones": "1. Inclina el torso hacia delante con la espalda recta\n2. Una mancuerna en cada mano colgando\n3. Rema llevando los codos hacia atrás\n4. Aprieta las escápulas\n5. Baja controlando",
+    "repBase": 12,
+    "seriesBase": 4,
+    "patron": "tiron_horizontal",
+    "tipo": "compuesto",
+    "entorno": "gimnasio",
+    "prioridad": 1
+  }
+]
