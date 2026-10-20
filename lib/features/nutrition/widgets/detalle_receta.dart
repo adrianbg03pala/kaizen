@@ -143,12 +143,12 @@ class _DetalleRecetaState extends State<DetalleReceta> {
             const SizedBox(width: 6),
             Expanded(
                 child: KStat(
-                    value: '${macros.proteina.round()}g',
+                    value: '${macros.proteina.round()} g',
                     label: 'proteína')),
             const SizedBox(width: 6),
             Expanded(
                 child: KStat(
-                    value: '${macros.carbos.round()}g', label: 'hidratos')),
+                    value: '${macros.carbos.round()} g', label: 'hidratos')),
             const SizedBox(width: 6),
             Expanded(
                 child: KStat(value: '${widget.receta.minutos}', label: 'minutos')),

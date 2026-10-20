@@ -16,6 +16,7 @@ import '../../../core/models/running_record.dart';
 import '../../../core/data/running_plans.dart';
 import '../widgets/desglose_sesion.dart';
 import '../widgets/dialogos_carrera.dart';
+import '../../../core/utils/numeros.dart';
 
 /// Carrera en curso. Se abre a pantalla completa (sin barra inferior)
 /// y sigue registrando con la pantalla apagada.
@@ -471,7 +472,7 @@ class _ActiveRunScreenState extends ConsumerState<ActiveRunScreen>
                             child: KStat(
                               value: _enCinta
                                   ? '--'
-                                  : run.distanceKm.toStringAsFixed(2),
+                                  : Numeros.dec(run.distanceKm, 2),
                               label: 'km',
                             ),
                           ),

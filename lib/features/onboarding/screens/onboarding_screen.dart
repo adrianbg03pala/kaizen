@@ -459,7 +459,7 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
       ('Mancuernas', Icons.fitness_center),
       ('Barra', Icons.horizontal_rule),
       ('Banco', Icons.airline_seat_flat),
-      ('Maquinas', Icons.settings),
+      ('Máquinas', Icons.settings),
       ('Peso corporal', Icons.accessibility_new),
     ];
 

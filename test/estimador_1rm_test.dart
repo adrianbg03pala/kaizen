@@ -97,7 +97,9 @@ void main() {
     test('el resumen omite el peso en ejercicios de peso corporal', () {
       expect(crear(0, 12).resumen, '12 reps');
       expect(crear(80, 10).resumen, '80 × 10');
-      expect(crear(82.5, 8).resumen, '82.5 × 8');
+      // Coma decimal: la aplicacion esta en espanol y todo numero que llega
+      // a la interfaz pasa por Numeros, que usa la coma como separador.
+      expect(crear(82.5, 8).resumen, '82,5 × 8');
     });
   });
 

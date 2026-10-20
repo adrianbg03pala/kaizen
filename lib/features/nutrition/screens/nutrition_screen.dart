@@ -18,6 +18,7 @@ import '../tabs/tab_diario.dart';
 import '../tabs/tab_progreso.dart';
 import '../tabs/tab_recetas.dart';
 import '../tabs/tab_compra.dart';
+import '../../../core/utils/numeros.dart';
 
 class NutritionScreen extends ConsumerStatefulWidget {
   /// Qué hacer nada más abrirse, si se llega desde un acceso rápido de
@@ -373,8 +374,10 @@ class _NutritionScreenState extends ConsumerState<NutritionScreen>
         ? _pesajes.last.kg
         : (delPerfil != null && delPerfil > 0 ? delPerfil : null);
 
+    // Con coma, como el resto de la interfaz. Al confirmar se normaliza a
+    // punto antes de parsear, de modo que vale escribir 80,5 o 80.5.
     final ctrl = TextEditingController(
-      text: inicial != null ? inicial.toStringAsFixed(1) : '',
+      text: inicial != null ? Numeros.dec(inicial, 1) : '',
     );
 
     final kg = await showDialog<double>(

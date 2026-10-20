@@ -1,4 +1,5 @@
 import 'dart:math';
+import '../utils/numeros.dart';
 
 /// Una serie registrada: el peso y las repeticiones que realmente hiciste.
 class SetLog {
@@ -74,9 +75,7 @@ class SetLog {
 
   /// "60 × 8"
   String get resumen {
-    final p = peso == peso.roundToDouble()
-        ? peso.toStringAsFixed(0)
-        : peso.toStringAsFixed(1);
+    final p = Numeros.limpio(peso, 1);
     return peso == 0 ? '$reps reps' : '$p × $reps';
   }
 }

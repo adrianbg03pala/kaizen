@@ -1,5 +1,6 @@
 import 'dart:math';
 import '../models/nutrition.dart';
+import '../utils/numeros.dart';
 
 /// Resultado del análisis semanal
 class AjusteCalorico {
@@ -240,8 +241,8 @@ class CaloriasAdaptativas {
     final direccion = cambio.abs() < 0.1
         ? 'tu peso se mantiene estable'
         : cambio < 0
-            ? 'estás bajando ${cambio.abs().toStringAsFixed(2)} kg por semana'
-            : 'estás subiendo ${cambio.toStringAsFixed(2)} kg por semana';
+            ? 'estás bajando ${Numeros.dec(cambio.abs(), 2)} kg por semana'
+            : 'estás subiendo ${Numeros.dec(cambio, 2)} kg por semana';
 
     final base = 'Con $dias días de datos, $direccion. '
         'Tu gasto real ronda las $gasto kcal al día';
@@ -249,15 +250,32 @@ class CaloriasAdaptativas {
     if (diferencia.abs() < 50) {
       return '$base, así que tu objetivo actual es correcto.';
     }
+
+    // El motivo se deduce del cambio de peso observado, no del signo de la
+    // propuesta. Un objetivo mal estimado de partida puede hacer que se
+    // sugiera bajar mientras el peso baja, y afirmar entonces que se está
+    // ganando peso contradiría a la frase anterior.
+    final bajando = cambio < -0.1;
+    final subiendo = cambio > 0.1;
+
     if (diferencia > 0) {
-      final motivo = objetivo == 'perder'
-          ? 'Estás bajando más rápido de lo saludable'
-          : 'Puedes comer algo más para seguir progresando';
+      final motivo = switch (objetivo) {
+        'perder' when bajando => 'Estás bajando más rápido de lo saludable',
+        'perder' => 'Tu objetivo estaba por debajo de tu gasto real',
+        'ganar' => 'Puedes comer algo más para seguir progresando',
+        _ when bajando => 'Estás perdiendo peso sin pretenderlo',
+        _ => 'Tu objetivo estaba por debajo de tu gasto real',
+      };
       return '$base. $motivo: te sugerimos subir $diferencia kcal.';
     }
-    final motivo = objetivo == 'perder'
-        ? 'Para seguir bajando'
-        : 'Estás ganando peso demasiado rápido';
+
+    final motivo = switch (objetivo) {
+      'perder' => 'Para seguir bajando',
+      'ganar' when subiendo => 'Estás ganando peso demasiado rápido',
+      'ganar' => 'Tu objetivo estaba por encima de tu gasto real',
+      _ when subiendo => 'Estás ganando peso demasiado rápido',
+      _ => 'Tu objetivo estaba por encima de tu gasto real',
+    };
     return '$base. $motivo, te sugerimos bajar ${diferencia.abs()} kcal.';
   }
 }

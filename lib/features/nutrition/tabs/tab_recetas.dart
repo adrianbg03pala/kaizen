@@ -202,7 +202,7 @@ class _TabRecetasState extends State<TabRecetas> {
               runSpacing: 6,
               children: [
                 KBadge('${macros.kcal} kcal'),
-                KBadge('${macros.proteina.round()}g prot',
+                KBadge('${macros.proteina.round()} g prot',
                     background: c.surfaceAlt, foreground: c.textSecondary),
                 KBadge('${r.minutos} min',
                     background: c.surfaceAlt, foreground: c.textSecondary),

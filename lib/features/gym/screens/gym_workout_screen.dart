@@ -14,6 +14,7 @@ import '../widgets/anatomia_ejercicio.dart';
 import '../widgets/lista_por_musculo.dart';
 import '../widgets/dialogo_sustitucion.dart';
 import '../widgets/dialogo_resumen.dart';
+import '../../../core/utils/numeros.dart';
 
 /// Sesión de gimnasio en curso.
 ///
@@ -106,9 +107,11 @@ class _GymWorkoutScreenState extends State<GymWorkoutScreen> {
         if (_series[i][s].hecha) continue;
         final ref = s < previas.length ? previas[s] : previas.last;
         if (ref.peso > 0) {
-          _series[i][s].peso.text = ref.peso == ref.peso.roundToDouble()
-              ? ref.peso.toStringAsFixed(0)
-              : ref.peso.toStringAsFixed(1);
+          // Con coma, igual que la columna "anterior" que tiene al lado.
+          // Se puede porque SerieEnCurso.pesoNum normaliza la coma a punto
+          // antes de parsear, de modo que el usuario puede escribir
+          // indistintamente 72,5 o 72.5.
+          _series[i][s].peso.text = Numeros.limpio(ref.peso, 1);
         }
         _series[i][s].reps.text = '${ref.reps}';
       }

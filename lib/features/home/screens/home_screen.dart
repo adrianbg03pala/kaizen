@@ -22,6 +22,7 @@ import '../../../core/services/running_records_service.dart';
 import '../../../core/services/completed_sessions_service.dart';
 import '../../gym/screens/gym_workout_screen.dart';
 import '../../running/screens/active_run_screen.dart';
+import '../../../core/utils/numeros.dart';
 
 class HomeScreen extends ConsumerStatefulWidget {
   const HomeScreen({super.key});
@@ -548,7 +549,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen>
               child: KStat(value: '$_sesionesRunHechas', label: 'sesiones')),
           const SizedBox(width: AppTheme.xs),
           Expanded(
-              child: KStat(value: km.toStringAsFixed(1), label: 'km')),
+              child: KStat(value: Numeros.dec(km, 1), label: 'km')),
           const SizedBox(width: AppTheme.xs),
           Expanded(child: KStat(value: '$min', label: 'minutos')),
         ],
@@ -557,16 +558,27 @@ class _HomeScreenState extends ConsumerState<HomeScreen>
 
     final sesiones = _histGym.length;
     final min = _histGym.fold<int>(0, (s, h) => s + h.seconds) ~/ 60;
+
+    // El volumen se expresa en toneladas en cuanto pasa del millar, porque
+    // un histórico de meses llega a cifras de cinco dígitos que no se leen
+    // de un vistazo. La etiqueta es «volumen» y no «kg movidos» por dos
+    // motivos: entraba en dos líneas y descuadraba la fila respecto a las
+    // otras tres, y habría contradicho a la propia cifra en cuanto esta
+    // pasa a toneladas.
     final volumen = _volumenTotal >= 1000
-        ? '${(_volumenTotal / 1000).toStringAsFixed(1)}t'
-        : '${_volumenTotal.round()}';
+        ? '${Numeros.dec(_volumenTotal / 1000, 1)} t'
+        : '${_volumenTotal.round()} kg';
+
+    // Por encima de las dos horas el minutero deja de decir nada.
+    final tiempo = min >= 120 ? '${min ~/ 60} h' : '$min min';
+
     return Row(
       children: [
         Expanded(child: KStat(value: '$sesiones', label: 'sesiones')),
         const SizedBox(width: AppTheme.xs),
-        Expanded(child: KStat(value: volumen, label: 'kg movidos')),
+        Expanded(child: KStat(value: volumen, label: 'volumen')),
         const SizedBox(width: AppTheme.xs),
-        Expanded(child: KStat(value: '$min', label: 'minutos')),
+        Expanded(child: KStat(value: tiempo, label: 'tiempo')),
         const SizedBox(width: AppTheme.xs),
         Expanded(child: KStat(value: '${_racha()}', label: 'racha')),
       ],
@@ -737,12 +749,25 @@ class _HomeScreenState extends ConsumerState<HomeScreen>
             fecha: h.completedAt,
             icono: Icons.fitness_center,
           )),
-      ..._histRun.map((r) => _HistItem(
-            titulo: '${r.distanceKm.toStringAsFixed(2)} km',
-            detalle: '${r.formattedTime} · ${r.caloriesBurned} kcal',
-            fecha: r.completedAt,
-            icono: Icons.directions_run,
-          )),
+      // El titulo no puede ser la distancia: una sesion en cinta no la mide,
+      // y la que el usuario declara al terminar es opcional, de modo que la
+      // entrada aparecia como «0,00 km». Se titula por tanto con el tipo de
+      // sesion y la distancia pasa al detalle, donde solo figura si existe.
+      ..._histRun.map((r) {
+        final km = r.distanceKm > 0 ? '${Numeros.dec(r.distanceKm, 2)} km' : null;
+        return _HistItem(
+          titulo: r.planType == null || r.planType!.isEmpty
+              ? 'Carrera'
+              : 'Sesión de plan',
+          detalle: [
+            if (km != null) km,
+            r.formattedTime,
+            '${r.caloriesBurned} kcal',
+          ].join(' · '),
+          fecha: r.completedAt,
+          icono: Icons.directions_run,
+        );
+      }),
     ]..sort((a, b) => b.fecha.compareTo(a.fecha));
 
     return Column(

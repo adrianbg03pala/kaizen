@@ -3,6 +3,7 @@
 import 'package:flutter/material.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/models/nutrition.dart';
+import '../../../core/utils/numeros.dart';
 
 // ============================================================
 //  CANTIDAD
@@ -70,9 +71,9 @@ class DialogoCantidadState extends State<DialogoCantidad> {
           const SizedBox(height: AppTheme.md),
           Text(
             '${f.kcalPara(_gramos)} kcal · '
-            '${f.proteinaPara(_gramos).toStringAsFixed(1)}g prot · '
-            '${f.carbosPara(_gramos).toStringAsFixed(1)}g hidr · '
-            '${f.grasaPara(_gramos).toStringAsFixed(1)}g gras',
+            '${Numeros.dec(f.proteinaPara(_gramos), 1)} g prot · '
+            '${Numeros.dec(f.carbosPara(_gramos), 1)} g hidr · '
+            '${Numeros.dec(f.grasaPara(_gramos), 1)} g gras',
             style: Theme.of(context).textTheme.bodyMedium,
           ),
 

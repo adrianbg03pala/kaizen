@@ -126,6 +126,21 @@ class _EditorRecetaState extends State<EditorReceta> {
     return t;
   }
 
+  /// Nombre de la etiqueta tal como se muestra al usuario.
+  ///
+  /// Las etiquetas se guardan como identificadores sin tildes y con guion
+  /// bajo, porque es lo que se filtra y se compara. Sin esta traduccion, la
+  /// ficha de la receta mostraba «alto proteina» o «vegetariano» en lugar de
+  /// lo que se lee en el listado, que son «Alta en proteína» y «Vegetariana».
+  static String _nombreEtiqueta(String id) => const {
+        'alto_proteina': 'Alta en proteína',
+        'rapido': 'Rápida',
+        'ligera': 'Ligera',
+        'vegetariano': 'Vegetariana',
+        'dulce_sano': 'Capricho sano',
+      }[id] ??
+      id.replaceAll('_', ' ');
+
   // ----------------------------------------------------------
   Future<void> _anadirIngrediente() async {
     final food = await showModalBottomSheet<FoodItem>(
@@ -196,8 +211,11 @@ class _EditorRecetaState extends State<EditorReceta> {
           const SizedBox(height: AppTheme.sm),
           Row(
             children: [
+              // Los tres campos comparten fila. Con el reparto anterior, de
+              // 2 a 1 y 1, los rotulos «Tiempo» y «Raciones» no cabian y se
+              // mostraban cortados como «Tiem...» y «Racio...».
               Expanded(
-                flex: 2,
+                flex: 4,
                 child: DropdownButtonFormField<String>(
                   initialValue: _momento,
                   decoration: const InputDecoration(labelText: 'Momento'),
@@ -213,6 +231,7 @@ class _EditorRecetaState extends State<EditorReceta> {
               ),
               const SizedBox(width: AppTheme.sm),
               Expanded(
+                flex: 3,
                 child: TextField(
                   controller: _minutos,
                   keyboardType: TextInputType.number,
@@ -223,6 +242,7 @@ class _EditorRecetaState extends State<EditorReceta> {
               ),
               const SizedBox(width: AppTheme.sm),
               Expanded(
+                flex: 3,
                 child: TextField(
                   controller: _raciones,
                   keyboardType: TextInputType.number,
@@ -258,19 +278,19 @@ class _EditorRecetaState extends State<EditorReceta> {
                       const SizedBox(width: 6),
                       Expanded(
                           child: KStat(
-                              value: '${_prot.round()}g',
+                              value: '${_prot.round()} g',
                               label: 'proteína',
                               onDark: true)),
                       const SizedBox(width: 6),
                       Expanded(
                           child: KStat(
-                              value: '${_carb.round()}g',
+                              value: '${_carb.round()} g',
                               label: 'hidratos',
                               onDark: true)),
                       const SizedBox(width: 6),
                       Expanded(
                           child: KStat(
-                              value: '${_gras.round()}g',
+                              value: '${_gras.round()} g',
                               label: 'grasas',
                               onDark: true)),
                     ],
@@ -281,7 +301,7 @@ class _EditorRecetaState extends State<EditorReceta> {
                       spacing: 6,
                       runSpacing: 6,
                       children: _etiquetas
-                          .map((e) => KBadge(e.replaceAll('_', ' ')))
+                          .map((e) => KBadge(_nombreEtiqueta(e)))
                           .toList(),
                     ),
                   ],

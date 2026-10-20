@@ -12,6 +12,7 @@ import '../../../core/models/user_preferences.dart';
 import '../../../core/services/nutrition_service.dart';
 import '../../../core/services/calorias_adaptativas.dart';
 import '../widgets/grafica_peso.dart';
+import '../../../core/utils/numeros.dart';
 
 class TabProgreso extends StatelessWidget {
   final UserPreferences? prefs;
@@ -78,7 +79,7 @@ class TabProgreso extends StatelessWidget {
                 Row(
                   crossAxisAlignment: CrossAxisAlignment.end,
                   children: [
-                    Text(pesajes.last.kg.toStringAsFixed(1),
+                    Text(Numeros.dec(pesajes.last.kg, 1),
                         style: Theme.of(context).textTheme.displayMedium),
                     const SizedBox(width: 4),
                     Padding(
@@ -120,7 +121,7 @@ class TabProgreso extends StatelessWidget {
   final bajando = cambio < -0.05;
   final texto = cambio.abs() < 0.05
       ? 'Estable'
-      : '${cambio > 0 ? "+" : ""}${cambio.toStringAsFixed(2)} kg/sem';
+      : '${cambio > 0 ? "+" : ""}${Numeros.dec(cambio, 2)} kg/sem';
 
   return KBadge(
     texto,

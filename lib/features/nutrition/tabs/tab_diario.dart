@@ -8,6 +8,7 @@ import '../../../core/utils/fechas.dart';
 import '../../../core/widgets/kaizen_ui.dart';
 import '../../../core/models/nutrition.dart';
 import '../../../core/services/recomendador_recetas.dart';
+import '../../../core/utils/numeros.dart';
 
 class TabDiario extends StatelessWidget {
   final DateTime dia;
@@ -234,7 +235,7 @@ class TabDiario extends StatelessWidget {
                     style: Theme.of(context).textTheme.titleMedium),
               ),
               Text(
-                '${(agua * WaterLog.mlPorVaso / 1000).toStringAsFixed(2)} L',
+                '${Numeros.dec(agua * WaterLog.mlPorVaso / 1000, 2)} L',
                 style: Theme.of(context).textTheme.titleMedium,
               ),
             ],
@@ -360,7 +361,7 @@ class TabDiario extends StatelessWidget {
                         children: [
                           KBadge('${s.kcal} kcal'),
                           const SizedBox(width: 5),
-                          KBadge('${s.proteina.round()}g prot',
+                          KBadge('${s.proteina.round()} g prot',
                               background: c.surfaceAlt,
                               foreground: c.textSecondary),
                           const Spacer(),

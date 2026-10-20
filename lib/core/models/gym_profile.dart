@@ -95,8 +95,48 @@ class GymExercise {
       musculos.isEmpty ? 'general' : musculos.first;
 
   /// Texto legible del equipamiento -> "barra, banco"
-  String get equipamientoText =>
-      equipamiento.isEmpty ? 'peso corporal' : equipamiento.join(', ');
+  /// Material del ejercicio, escrito para leerse.
+  ///
+  /// El catalogo guarda identificadores en minuscula, sin tildes y con guion
+  /// bajo, como `maquina_press` o `barra_hex`, porque es lo que se compara
+  /// contra lo que el usuario declara tener. Eso vale para el filtro, pero no
+  /// para enseñarlo en pantalla. Aqui se traduce cada identificador a su
+  /// familia, y se eliminan los repetidos: un ejercicio que use
+  /// `maquina_press` y `maquina_pecho` dice «Máquina» una sola vez.
+  String get equipamientoText {
+    if (equipamiento.isEmpty) return 'Peso corporal';
+
+    const familias = <String, String>{
+      'maquina': 'Máquina',
+      'mancuerna': 'Mancuernas',
+      'barra': 'Barra',
+      'banco': 'Banco',
+      'polea': 'Polea',
+      'poleas': 'Polea',
+      'cuerda': 'Polea',
+      'disco': 'Disco',
+      'kettlebell': 'Kettlebell',
+      'goma': 'Goma elástica',
+      'paralelas': 'Paralelas',
+      'esterilla': 'Esterilla',
+      'step': 'Step',
+      'rueda': 'Rueda abdominal',
+    };
+
+    final nombres = <String>{};
+    for (final token in equipamiento) {
+      final t = token.toLowerCase();
+      final familia = familias.entries
+          .firstWhere((e) => t.startsWith(e.key),
+              orElse: () => const MapEntry('', ''))
+          .value;
+      nombres.add(familia.isNotEmpty
+          ? familia
+          : t.replaceAll('_', ' ').replaceFirstMapped(
+              RegExp('^.'), (m) => m[0]!.toUpperCase()));
+    }
+    return nombres.join(' · ');
+  }
 
   /// Acepta tanto String como List en el campo equipamiento
   static List<String> _asList(dynamic value) {
@@ -296,6 +336,8 @@ class GymHistoryEntry {
   String get duracion {
     final m = seconds ~/ 60;
     if (m < 60) return '$m min';
+    // Una sesión de sesenta minutos clavados se lee «1 h», no «1 h 0 min».
+    if (m % 60 == 0) return '${m ~/ 60} h';
     return '${m ~/ 60} h ${m % 60} min';
   }
 }

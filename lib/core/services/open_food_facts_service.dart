@@ -334,7 +334,13 @@ class OpenFoodFactsService {
 
   static String? _texto(dynamic v) {
     if (v == null) return null;
-    final s = v.toString().trim();
+
+    // El servicio de busqueda nuevo devuelve algunos campos como lista donde
+    // el punto de acceso antiguo devolvia una cadena. El caso que se dio fue
+    // `brands`: sin este tratamiento, toString() sobre una lista de Dart
+    // produce "[Hacendado]", con los corchetes incluidos, y asi se mostraba
+    // en la ficha del producto.
+    final s = (v is List ? v.join(', ') : v).toString().trim();
     return s.isEmpty ? null : s;
   }
 

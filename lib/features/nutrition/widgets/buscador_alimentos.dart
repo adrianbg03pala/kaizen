@@ -408,7 +408,7 @@ class _BuscadorAlimentosState extends State<BuscadorAlimentos> {
                     [
                       if (f.marca != null) f.marca!,
                       '${f.kcal100} kcal',
-                      '${f.proteina100.toStringAsFixed(0)}g prot',
+                      '${f.proteina100.toStringAsFixed(0)} g prot',
                       if (f.formato.isNotEmpty) f.formato,
                     ].join(' · '),
                     maxLines: 1,

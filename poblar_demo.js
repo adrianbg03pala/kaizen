@@ -21,8 +21,13 @@ if (!fs.existsSync(CLAVE)) {
 const uid = process.argv[2];
 const borrar = process.argv.includes('--borrar');
 
+// Escribe unicamente el historico de pasos, sin tocar comidas, pesajes ni
+// entrenamientos. Sirve para completar una cuenta ya poblada sin que cambien
+// las cifras que ya se hayan usado en una captura.
+const soloPasos = process.argv.includes('--pasos');
+
 if (!uid) {
-  console.error('Uso: node poblar_demo.js <uid> [--borrar]');
+  console.error('Uso: node poblar_demo.js <uid> [--borrar] [--pasos]');
   process.exit(1);
 }
 
@@ -30,8 +35,29 @@ initializeApp({ credential: cert(JSON.parse(fs.readFileSync(CLAVE, 'utf8'))) });
 const db = getFirestore();
 
 const DIAS = 21;
-const PESO_INICIAL = 82.0;
-const OBJETIVO_KCAL = 2400;
+
+// El peso termina en 80,0 kg el dia de hoy, que es el que el usuario de
+// demostracion declara en el cuestionario: 80 kg, 180 cm, 22 anos.
+// 81,21 - 22 dias x 0,055 = 80,0
+const PESO_INICIAL = 81.21;
+const OBJETIVO_KCAL = 2800;
+
+// Las raciones base del catalogo suman unas 1.846 kcal al dia, que es poco
+// para alguien de 80 kg que entrena cuatro dias por semana. Se escalan para
+// que la ingesta media ronde las 2.585 kcal.
+//
+// Con esa ingesta y una bajada de 0,055 kg al dia, el balance energetico da
+// un gasto real de unas 3.000 kcal, por encima de las 2.821 que estima
+// Mifflin-St Jeor. El motor adaptativo propone entonces subir el objetivo,
+// que es justo lo que el apartado 7.6.4 de la memoria explica: la formula
+// teorica se queda corta y los datos reales la corrigen.
+// El valor esta calibrado contra la ejecucion real: con 1,40 la ingesta media
+// quedaba en 2.576 kcal y el motor estimaba un gasto de 2.858, a solo 37 kcal
+// del objetivo teorico de 2.821, por debajo del umbral de 50 que hace falta
+// para que proponga un cambio. Con 1,47 la ingesta sube a unas 2.700 kcal, el
+// gasto estimado a unas 2.990 y la sugerencia aparece con unas 165 kcal de
+// diferencia, lejos tanto del umbral como del tope de 250.
+const ESCALA_RACION = 1.47;
 
 const clave = (d) =>
   `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(
@@ -73,41 +99,87 @@ const COMIDAS = {
   ],
 };
 
-// Días de gimnasio: rutina de 4 días repetida
-const SESIONES = [
-  { dayId: 'day_1', nombre: 'Día 1 · Pecho y tríceps',
-    ejercicios: [
-      { id: 'gym_pecho_001', nombre: 'Press de Banca Plano', peso: 70, reps: 8, series: 4 },
-      { id: 'gym_pecho_004', nombre: 'Press de Pecho con Mancuernas', peso: 26, reps: 10, series: 3 },
-      { id: 'gym_pecho_010', nombre: 'Máquina Pectoral', peso: 45, reps: 12, series: 3 },
-      { id: 'gym_triceps_001', nombre: 'Extensión de Tríceps en Polea', peso: 30, reps: 12, series: 3 },
-    ] },
-  { dayId: 'day_2', nombre: 'Día 2 · Espalda y bíceps',
-    ejercicios: [
-      { id: 'gym_espalda_008', nombre: 'Remo con Barra', peso: 60, reps: 8, series: 4 },
-      { id: 'gym_espalda_001', nombre: 'Jalón Lateral', peso: 55, reps: 10, series: 3 },
-      { id: 'gym_biceps_001', nombre: 'Curl de Bíceps con Barra', peso: 30, reps: 10, series: 3 },
-      { id: 'gym_biceps_008', nombre: 'Curl Martillo', peso: 14, reps: 12, series: 3 },
-    ] },
-  { dayId: 'day_3', nombre: 'Día 3 · Pierna',
-    ejercicios: [
-      { id: 'gym_piernas_002', nombre: 'Sentadilla con Barra', peso: 90, reps: 6, series: 4 },
-      { id: 'gym_espalda_018', nombre: 'Peso Muerto Rumano', peso: 80, reps: 8, series: 4 },
-      { id: 'gym_piernas_004', nombre: 'Prensa de Piernas', peso: 160, reps: 12, series: 3 },
-      { id: 'gym_pantorrillas_002', nombre: 'Elevación de Talones en Máquina', peso: 70, reps: 15, series: 3 },
-    ] },
-  { dayId: 'day_4', nombre: 'Día 4 · Hombro y core',
-    ejercicios: [
-      { id: 'gym_hombros_001', nombre: 'Press Militar', peso: 40, reps: 8, series: 4 },
-      { id: 'gym_hombros_003', nombre: 'Elevaciones Laterales', peso: 10, reps: 15, series: 3 },
-      { id: 'gym_espalda_013', nombre: 'Face Pulls', peso: 25, reps: 15, series: 3 },
-      { id: 'gym_core_009', nombre: 'Cable Crunch', peso: 35, reps: 15, series: 3 },
-    ] },
-];
+// ---------------------------------------------------------------------------
+//  SESIONES DE GIMNASIO
+// ---------------------------------------------------------------------------
+//
+// El historico NO se inventa: se construye sobre la rutina que el motor le ha
+// generado al propio usuario, leyendola de users/{uid}/gym_plans. Asi los
+// ejercicios del historico son los mismos que aparecen en la pantalla de
+// entrenamiento, y funcionan tanto el autorrelleno a partir de la ultima
+// sesion como la deteccion de marcas personales.
+//
+// Si no hay rutina todavia, el script avisa y se salta el bloque de gimnasio.
+
+/// Carga desde Firestore el plan activo y el catalogo de ejercicios, y
+/// devuelve una lista de sesiones lista para poblar.
+async function cargarSesiones(col) {
+  const planes = await col('gym_plans').get();
+  if (planes.empty) return null;
+
+  const doc =
+    planes.docs.find((d) => d.data().active === true) ?? planes.docs[0];
+  const dias = doc.data().days ?? [];
+  if (dias.length === 0) return null;
+
+  // Catalogo: id -> ficha, para sacar el nombre y el tipo de cada ejercicio
+  const cat = {};
+  const snap = await db.collection('ejercicios').get();
+  snap.docs.forEach((d) => (cat[d.id] = d.data()));
+
+  return dias.map((dia) => ({
+    dayId: dia.dayId,
+    nombre: dia.name,
+    ejercicios: (dia.exercises ?? []).map((e) => {
+      const ficha = cat[e.exerciseId] ?? {};
+      return {
+        id: e.exerciseId,
+        nombre: ficha.nombre ?? e.exerciseId,
+        peso: pesoDePartida(e.exerciseId, ficha),
+        reps: e.reps ?? 10,
+        series: e.series ?? 3,
+      };
+    }),
+  }));
+}
+
+/// Peso inicial verosimil para un usuario intermedio de 80 kg.
+///
+/// No hay forma de saber cuanto levanta alguien, asi que se estima por grupo
+/// muscular y se corrige segun el ejercicio sea compuesto o de aislamiento y
+/// segun el material que emplee. Solo tiene que resultar creible en una
+/// captura, y progresa semana a semana como en la realidad.
+function pesoDePartida(id, ficha) {
+  const musculo = (ficha.musculos ?? ['general'])[0];
+  const base = {
+    cuadriceps: 90, isquiotibiales: 70, 'glúteos': 60, gluteos: 60,
+    pantorrillas: 70, espalda_dorsal: 60, trapecio: 40, pecho: 60,
+    hombros: 35, biceps: 25, triceps: 25, antebrazo: 15,
+    core: 20, oblicuos: 20,
+  }[musculo] ?? 30;
+
+  const equipo = ficha.equipamiento ?? [];
+  let peso = base;
+
+  if (ficha.tipo === 'aislamiento') peso *= 0.45;
+  if (equipo.some((x) => String(x).startsWith('mancuerna'))) peso *= 0.4;
+  if (equipo.some((x) => String(x).startsWith('maquina'))) peso *= 1.1;
+  if (equipo.includes('polea') || equipo.includes('poleas')) peso *= 0.6;
+
+  // Sin carga externa: dominadas, fondos, plancha y similares
+  const corporal =
+    equipo.length === 0 ||
+    equipo.every((x) => ['barra_dominadas', 'paralelas', 'esterilla'].includes(x));
+  if (corporal) return 0;
+
+  // Redondeo al disco de 2,5 kg, que es como se carga una barra
+  return Math.max(5, Math.round(peso / 2.5) * 2.5);
+}
 
 const COLECCIONES = [
   'food_log', 'food_recent', 'water_log', 'weight_log',
   'set_logs', 'exercise_records', 'gym_history', 'recipe_log',
+  'pasos_log',
 ];
 
 async function vaciar() {
@@ -124,7 +196,29 @@ async function vaciar() {
 async function poblar() {
   const col = (n) => db.collection('users').doc(uid).collection(n);
 
+  const SESIONES = await cargarSesiones(col);
+  if (!SESIONES) {
+    console.log(
+      '\nAVISO: este usuario no tiene rutina generada todavia.\n' +
+      'Termina el cuestionario en la aplicacion y vuelve a ejecutar esto,\n' +
+      'o el historico de gimnasio quedara vacio.\n'
+    );
+  } else {
+    console.log(
+      `Rutina encontrada: ${SESIONES.length} dias, ` +
+      `${SESIONES.reduce((n, s) => n + s.ejercicios.length, 0)} ejercicios`
+    );
+  }
+
+  // Dias de la semana en que entrena, segun cuantos dias tenga la rutina.
+  // Se dejan descansos repartidos en lugar de encadenarlos todos seguidos.
+  const CALENDARIO = {
+    1: [2], 2: [2, 5], 3: [1, 3, 5], 4: [1, 2, 4, 5],
+    5: [1, 2, 3, 5, 6], 6: [1, 2, 3, 4, 5, 6], 7: [0, 1, 2, 3, 4, 5, 6],
+  }[SESIONES?.length ?? 0] ?? [];
+
   let escritas = 0;
+  let kcalTotales = 0;
   let peso = PESO_INICIAL;
 
   for (let i = DIAS; i >= 0; i--) {
@@ -134,7 +228,7 @@ async function poblar() {
 
     // ---------- COMIDAS ----------
     // Come algo menos de su gasto, con variación natural entre días
-    const factor = 1 + ruido(0.12);
+    const factor = ESCALA_RACION * (1 + ruido(0.12));
     for (const [momento, alimentos] of Object.entries(COMIDAS)) {
       // Un día de cada siete se salta el snack, como pasa en la vida real
       if (momento === 'snack' && i % 7 === 3) continue;
@@ -156,8 +250,28 @@ async function poblar() {
           fecha: hora.toISOString(),
           dia,
         });
+        kcalTotales += Math.round((a.kcal * g) / a.g);
         escritas++;
       }
+    }
+
+    // ---------- PASOS ----------
+    // Solo los dias anteriores a hoy. El numero grande de la tarjeta sale
+    // del sensor del movil, no de aqui, asi que escribir el dia de hoy
+    // dejaria la barra de hoy con un valor que no se corresponderia con la
+    // cifra de arriba. Lo de hoy lo escribe la propia aplicacion en cuanto
+    // el sensor cuenta algo.
+    if (i > 0) {
+      const finde = [0, 6].includes(fecha.getDay());
+      // Entre semana por encima del objetivo de 10.000 y los findes por
+      // debajo, para que la fila de barras tenga dias cumplidos en verde y
+      // dias sin cumplir en gris, en lugar de salir toda del mismo color.
+      const base = finde ? 7400 : 11300;
+      batch.set(col('pasos_log').doc(dia), {
+        dia,
+        pasos: Math.max(1500, Math.round(base + ruido(2600))),
+        fecha: fecha.toISOString(),
+      });
     }
 
     // ---------- AGUA ----------
@@ -179,16 +293,18 @@ async function poblar() {
     }
 
     // ---------- GIMNASIO ----------
-    // Entrena lunes, martes, jueves y viernes
     const diaSemana = fecha.getDay();
-    if ([1, 2, 4, 5].includes(diaSemana)) {
-      const sesion = SESIONES[[1, 2, 4, 5].indexOf(diaSemana)];
+    if (SESIONES && CALENDARIO.includes(diaSemana)) {
+      const sesion = SESIONES[CALENDARIO.indexOf(diaSemana)];
       const semana = Math.floor((DIAS - i) / 7);
       let seriesTotales = 0;
 
       for (const ej of sesion.ejercicios) {
-        // Progresión: sube algo de peso cada semana
-        const pesoHoy = ej.peso + semana * (ej.peso > 50 ? 2.5 : 1.25);
+        // Progresión: sube algo de peso cada semana. Los ejercicios sin carga
+        // externa se quedan a cero y progresan en repeticiones, no en peso.
+        const pesoHoy = ej.peso === 0
+            ? 0
+            : ej.peso + semana * (ej.peso > 50 ? 2.5 : 1.25);
         for (let s = 1; s <= ej.series; s++) {
           // Las últimas series bajan alguna repetición, como en la realidad
           const reps = Math.max(4, ej.reps - (s > 2 ? 1 : 0));
@@ -253,12 +369,57 @@ async function poblar() {
   console.log(`\n${escritas} documentos escritos`);
   console.log(`${Object.keys(porEjercicio).length} récords calculados`);
   console.log(`Peso de ${PESO_INICIAL} a ${peso.toFixed(1)} kg en ${DIAS} días`);
+  const mediaKcal = Math.round(kcalTotales / (DIAS + 1));
+  console.log(`Ingesta media de ${mediaKcal} kcal al día`);
+  console.log(
+    `Gasto real que deberia estimar el motor: ` +
+    `${Math.round(mediaKcal + (0.055 * 7700))} kcal al día`
+  );
   console.log(`\nEn la app: Nutrición → Progreso. El motor ya tiene datos.`);
-  console.log(`Pon tu objetivo en ${OBJETIVO_KCAL} kcal para ver la sugerencia.`);
+}
+
+/// Rellena solo pasos_log, dejando el resto de la cuenta como estaba.
+async function poblarSoloPasos() {
+  const col = (n) => db.collection('users').doc(uid).collection(n);
+
+  const viejos = await col('pasos_log').get();
+  if (!viejos.empty) {
+    const b = db.batch();
+    viejos.docs.forEach((d) => b.delete(d.ref));
+    await b.commit();
+    console.log(`pasos_log: ${viejos.size} borrados`);
+  }
+
+  const batch = db.batch();
+  let n = 0;
+  for (let i = DIAS; i >= 1; i--) {
+    const fecha = hace(i);
+    const dia = clave(fecha);
+    const finde = [0, 6].includes(fecha.getDay());
+    const base = finde ? 7400 : 11300;
+    batch.set(col('pasos_log').doc(dia), {
+      dia,
+      pasos: Math.max(1500, Math.round(base + ruido(2600))),
+      fecha: fecha.toISOString(),
+    });
+    n++;
+  }
+  await batch.commit();
+
+  console.log(`\n${n} días de pasos escritos, de ayer hacia atrás`);
+  console.log('El dia de hoy no se escribe: ese numero sale del sensor del');
+  console.log('movil, y la aplicacion lo guarda sola en cuanto cuenta algo.');
 }
 
 async function main() {
   console.log(`\nUsuario: ${uid}\n`);
+
+  if (soloPasos) {
+    console.log('Solo pasos: no se toca nada mas.');
+    await poblarSoloPasos();
+    process.exit(0);
+  }
+
   console.log('Limpiando datos anteriores…');
   await vaciar();
 

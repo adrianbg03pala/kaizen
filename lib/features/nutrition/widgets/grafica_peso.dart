@@ -3,6 +3,7 @@
 
 import 'package:flutter/material.dart';
 import '../../../core/models/nutrition.dart';
+import '../../../core/utils/numeros.dart';
 
 // ============================================================
 //  GRÁFICA DE PESO
@@ -62,7 +63,7 @@ class GraficaPeso extends CustomPainter {
       final valor = maxKg - rango * i / 2;
       final tp = TextPainter(
         text: TextSpan(
-          text: valor.toStringAsFixed(1),
+          text: Numeros.dec(valor, 1),
           style: TextStyle(fontSize: 9, color: texto),
         ),
         textDirection: TextDirection.ltr,
