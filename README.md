@@ -26,7 +26,7 @@ adapta al material y la disponibilidad reales de cada persona.
 - Ejecución en segundo plano mediante un servicio en primer plano de Android, de forma que
   el seguimiento continúa con la pantalla apagada.
 - Indicaciones por voz durante la sesión.
-- Planes progresivos de 5K y 10K.
+- Planes progresivos de 5 y 10 km.
 
 **Musculación**
 
@@ -53,7 +53,7 @@ adapta al material y la disponibilidad reales de cada persona.
 
 ## Arquitectura
 
-Arquitectura en capas con patrón repositorio:
+Arquitectura en capas:
 
 ```
 lib/
@@ -79,7 +79,7 @@ consulta la base de datos directamente.
 |---|---|
 | Framework | Flutter 3.35.7 / Dart 3 |
 | Interfaz | Material Design 3 |
-| Estado | Riverpod 2.4 |
+| Estado | Riverpod 2.6 |
 | Navegación | GoRouter 13 |
 | Autenticación | Firebase Auth con Google Sign-In |
 | Base de datos | Cloud Firestore |
