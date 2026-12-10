@@ -526,8 +526,13 @@ class _HomeScreenState extends ConsumerState<HomeScreen>
                 AppTheme.md, 0, AppTheme.md, AppTheme.md),
             title: Text('Ver la sesión paso a paso',
                 style: Theme.of(context).textTheme.titleSmall),
+            // Bloques y fases no son lo mismo: un bloque que se repite seis
+            // veces aporta una sola entrada y doce fases. Aqui se contaban
+            // las fases y se las llamaba bloques, de modo que la misma sesion
+            // aparecia como «14 bloques» en inicio y como «3 bloques · 14
+            // fases» en la pantalla del plan. Se unifica con esta ultima.
             subtitle: Text('${ins.minutosTotales} min · '
-                '${ins.phases.length} bloques de trabajo',
+                '${ins.bloques.length} bloques · ${ins.phases.length} fases',
                 style: Theme.of(context).textTheme.bodySmall),
             children: [DesgloseSesion(instrucciones: ins)],
           ),

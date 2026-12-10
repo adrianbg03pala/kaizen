@@ -118,6 +118,14 @@ Future<double?> pedirDistanciaCinta(
   final ctrl = TextEditingController();
   final minutos = segundos ~/ 60;
 
+  // Concordancia: una sesion corta decia «Has entrenado 1 minutos», y una de
+  // menos de sesenta segundos decia «0 minutos», que ademas no es cierto.
+  final duracion = switch (minutos) {
+    0 => 'Has entrenado menos de un minuto',
+    1 => 'Has entrenado 1 minuto',
+    _ => 'Has entrenado $minutos minutos',
+  };
+
   return showDialog<double>(
     context: context,
     builder: (context) => AlertDialog(
@@ -127,7 +135,7 @@ Future<double?> pedirDistanciaCinta(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Text(
-            'Has entrenado $minutos minutos. Mira la pantalla de la cinta y '
+            '$duracion. Mira la pantalla de la cinta y '
             'apunta los kilómetros para calcular tu ritmo.',
             style: Theme.of(context).textTheme.bodySmall,
           ),

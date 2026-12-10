@@ -98,7 +98,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                         'Rutina de gimnasio adaptada a tu material'),
                     const SizedBox(height: AppTheme.sm),
                     _punto(context, Icons.directions_run,
-                        'Planes de 8 semanas para 5K y 10K'),
+                        'Planes de 8 semanas para 5 y 10 km'),
                     const SizedBox(height: AppTheme.sm),
                     _punto(context, Icons.restaurant_menu,
                         'Calorías, recetas y lista de la compra'),
